@@ -1,0 +1,12 @@
+family,policy,pairs,solved_32,solved_64,solved_128,solved_256,solved_64_incl_prepass,median_prepass,median_capped_256,false_positives_256
+random,tree,500,30,70,163,299,70,0.0,205.5,0
+random,memo,500,38,122,392,500,122,0.0,96.5,0
+random,forward,500,94,339,492,500,339,0.0,50.0,0
+random,backward,500,3,11,64,494,11,0.0,188.5,0
+random,backward_meet,500,14,61,294,500,61,0.0,118.0,0
+random,alternate,500,33,274,500,500,274,0.0,62.0,0
+random,meet,500,82,379,500,500,379,0.0,49.0,0
+random,small_only,500,97,389,500,500,389,0.0,47.0,0
+random,small,500,148,450,500,500,450,0.0,42.0,0
+random,cone_forward,500,184,470,500,500,2,227.0,37.0,0
+random,cone_small,500,182,475,500,500,2,227.0,37.5,0
