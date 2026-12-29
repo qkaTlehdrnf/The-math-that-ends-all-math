@@ -1,0 +1,54 @@
+{
+  "project": {
+    "id": "proof-search",
+    "title": "양방향 증명 탐색 2차 실험",
+    "goal": "규칙 탐색과 검증 비용을 함께 줄이는 조건을 찾는다.",
+    "description_llm": "각 역할은 지정한 산출물만 작성하며 재현과 판정을 분리한다.",
+    "domain": "mathematics",
+    "completion_criteria": "독립 실행에서 검증된 증명 수, 전체 소요 시간, 실패 유형을 재현하고 계속 또는 중단 근거를 기록한다."
+  },
+  "tasks": [
+    {
+      "id": "protocol", "assigned_agent": "design",
+      "action": "규칙 표현, 분할, 예산, 사전 선별 비용과 평가 지표를 실험 전에 고정한다.",
+      "prerequisite_task_ids": [],
+      "context": {"artifact": "docs/protocol-v2.md"},
+      "done_when": "데이터 분리 기준과 중단 조건을 명시했다."
+    },
+    {
+      "id": "cases", "assigned_agent": "data",
+      "action": "새 구조와 시드로 대체 증명, 공유 전제, 유도 불가 사례를 만든다.",
+      "prerequisite_task_ids": ["protocol"],
+      "context": {"artifact": "toy/cases_v2.py"},
+      "done_when": "기준 폐쇄와 레이블이 일치하고 정답 정보가 입력에 노출되지 않는다."
+    },
+    {
+      "id": "policy", "assigned_agent": "search",
+      "action": "제한된 역방향 선별과 공유 전제 우선순위를 구현한다.",
+      "prerequisite_task_ids": ["protocol"],
+      "context": {"artifact": "toy/policy_v2.py"},
+      "done_when": "두 기능을 각각 끌 수 있고 탐색 및 사전 선별 비용을 따로 기록한다."
+    },
+    {
+      "id": "checker", "assigned_agent": "verification",
+      "action": "탐색기 내부 상태와 분리된 증명 재생기와 오답 사례를 작성한다.",
+      "prerequisite_task_ids": ["protocol"],
+      "context": {"artifact": "tests/test_replay_v2.py"},
+      "done_when": "누락된 전제, 순환 의존, 목표 바꿔치기를 거부한다."
+    },
+    {
+      "id": "measure", "assigned_agent": "evaluation",
+      "action": "같은 문제와 시간 한도에서 기준선 및 각 기능의 기여도를 측정한다.",
+      "prerequisite_task_ids": ["cases", "policy", "checker"],
+      "context": {"artifact": "results/paired-v2.csv"},
+      "done_when": "각 문제의 비용, 검증 결과와 실패 원인이 기록됐다."
+    },
+    {
+      "id": "audit", "assigned_agent": "replication",
+      "action": "별도 환경에서 원본 문제와 증명을 다시 검사하고 재현 차이를 보고한다.",
+      "prerequisite_task_ids": ["measure"],
+      "context": {"artifact": "docs/replication-v2.md", "reviews": ["measure", "checker", "policy", "cases", "protocol"]},
+      "done_when": "차이와 누락을 포함한 근거로 Lean 실험의 진행 또는 보류 의견을 작성했다."
+    }
+  ]
+}
