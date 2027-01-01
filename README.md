@@ -21,6 +21,7 @@
 - [실험 3: 공리를 단백질처럼 모양이 맞는 면끼리 붙이기](experiments/docking/README.md): 실제 증명은 접합면이 넓은 결합을 수십 배 선호하고, 이를 탐색에 넣으면 28개 중 25개가 빨라짐
 - [실험 4a: 실제 Lean 증명을 공리 조각까지 풀기](experiments/lean_unfold/README.md): Lean 커널이 검사한 증명 항은 공리 조각을 세 가지 이음새로 끼운 나무이고, `i(i(x)) = x`는 풀면 공리 조각 32개
 - [실험 4b: 모양을 벡터로, 맞물림을 내적으로, 붙이기를 외적으로](experiments/vector_docking/README.md): 기호 계산과 100% 일치, 2,048차원으로 압축해도 판정 완벽
+- [실험 5: 유명한 작은 정리부터](experiments/famous_theorems/README.md): 피타고라스, 코사인 법칙, 탈레스를 내적 공리로 증명하고 Lean 커널 검사 통과, 그린 정리까지의 단계 계획
 
 ## 현재 판단
 
