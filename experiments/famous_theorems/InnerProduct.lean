@@ -26,7 +26,7 @@ theorem thm1 (H_perp : (dot a b) = zero) : (dot (vadd a b) (vadd a b)) = (sadd (
 #print axioms thm1
 -- Expansion (law of cosines): |a+b|² = |a|² + 2a·b + |b|² (8 steps)
 theorem thm2  : (dot (vadd a b) (vadd a b)) = (sadd (dot a a) (sadd (sadd (dot a b) (dot a b)) (dot b b))) :=
-  (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (D1 a b (vadd a b)) (congrArg (fun h => (sadd h (dot b (vadd a b)))) (D2 a (vadd a b)))) (congrArg (fun h => (sadd (dot (vadd a b) a) h)) (D2 b (vadd a b)))) (congrArg (fun h => (sadd (dot (vadd a b) a) h)) (D1 a b b))) (congrArg (fun h => (sadd h (sadd (dot a b) (dot b b)))) (D1 a b a))) (congrArg (fun h => (sadd (sadd (dot a a) h) (sadd (dot a b) (dot b b)))) (Eq.symm (D2 a b)))) (S1 (dot a a) (dot a b) (sadd (dot a b) (dot b b)))) (congrArg (fun h => (sadd (dot a a) h)) (Eq.symm (S1 (dot a b) (dot a b) (dot b b)))))
+  (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (Eq.trans (D1 a b (vadd a b)) (congrArg (fun h => (sadd h (dot b (vadd a b)))) (D2 a (vadd a b)))) (congrArg (fun h => (sadd h (dot b (vadd a b)))) (D1 a b a))) (S1 (dot a a) (dot b a) (dot b (vadd a b)))) (congrArg (fun h => (sadd (dot a a) (sadd h (dot b (vadd a b))))) (D2 b a))) (congrArg (fun h => (sadd (dot a a) (sadd (dot a b) h))) (D2 b (vadd a b)))) (congrArg (fun h => (sadd (dot a a) (sadd (dot a b) h))) (D1 a b b))) (congrArg (fun h => (sadd (dot a a) h)) (Eq.symm (S1 (dot a b) (dot a b) (dot b b)))))
 
 #print axioms thm2
 -- Thales: |p| = |a| ⇒ (p − a) ⊥ (p + a) (10 steps)

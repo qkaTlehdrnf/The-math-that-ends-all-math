@@ -15,7 +15,9 @@ sys.path.insert(0, str(HERE))
 from terms import size, check_proof, show  # noqa: E402
 from search import one_way, two_way  # noqa: E402
 from guided import guided_two_way  # noqa: E402
-from inner import AXIOMS, PROBLEMS, CONSTS  # noqa: E402
+from inner import AXIOMS, PROBLEMS, CONSTS, use_types  # noqa: E402
+
+use_types()
 
 BUDGET, SLACK = 400_000, 6
 PRICES = {0: 3, 1: 2, "default": 1}

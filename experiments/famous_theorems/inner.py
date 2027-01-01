@@ -40,3 +40,29 @@ PROBLEMS = [
 ]
 
 CONSTS = ["0", "a", "b", "p"]
+
+# ---------- keeping numbers and vectors apart ----------
+# The engine of experiment 2 has one kind of thing, so x + 0 = x would also
+# fire on the vector a and make the meaningless "a + 0". typed_steps drops
+# every step that puts a vector where a number belongs or the reverse.
+VECTOR_HEADS = {"a", "b", "p", "vadd", "vneg"}
+VECTOR_VARS = {"u", "v", "w"}
+
+
+def is_vector(t):
+    return t in VECTOR_VARS if isinstance(t, str) else t[0] in VECTOR_HEADS
+
+
+def typed_steps(t, rules, pool, max_fill=3):
+    from terms import steps
+    pool = [x for x in pool if not isinstance(x, str)]  # problems here are closed
+    for new, step in steps(t, rules, pool, max_fill):
+        if all((v in VECTOR_VARS) == is_vector(x) for v, x in step[3].items()):
+            yield new, step
+
+
+def use_types():
+    """Make the searchers of experiments 2 and 3 use typed_steps."""
+    import guided
+    import search
+    search.steps = guided.steps = typed_steps

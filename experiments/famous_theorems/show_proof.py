@@ -8,7 +8,9 @@ sys.path.insert(0, str(HERE))
 from terms import size, show  # noqa: E402
 from guided import guided_two_way  # noqa: E402
 from analyze import replay  # noqa: E402
-from inner import AXIOMS, PROBLEMS, CONSTS  # noqa: E402
+from inner import AXIOMS, PROBLEMS, CONSTS, use_types  # noqa: E402
+
+use_types()
 PRICES, SLACK, BUDGET = {0: 3, 1: 2, "default": 1}, 6, 400_000
 
 name, hyps, s, t = PROBLEMS[0]

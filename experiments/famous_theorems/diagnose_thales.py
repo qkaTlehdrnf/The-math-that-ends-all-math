@@ -16,9 +16,9 @@ HERE = Path(__file__).resolve().parent
 for d in ("equational", "docking"):
     sys.path.insert(0, str(HERE.parent / d))
 sys.path.insert(0, str(HERE))
-from terms import size, steps  # noqa: E402
+from terms import size  # noqa: E402
 from guided import price_table  # noqa: E402
-from inner import AXIOMS, PROBLEMS, CONSTS  # noqa: E402
+from inner import AXIOMS, PROBLEMS, CONSTS, typed_steps as steps  # noqa: E402
 
 CONTACT, FLAT = {0: 3, 1: 2, "default": 1}, {"default": 1}
 SETTINGS = [(i, pl, rule) for i in range(3) for pl in ("contact", "flat")
@@ -31,8 +31,7 @@ def search(job, budget=400_000):
     rules = AXIOMS + hyps
     limit = max(size(s), size(t)) + 6
     price = price_table(rules, CONTACT if price_label == "contact" else FLAT)
-    # These problems have no variables; "x" matches the pool of guided.py.
-    pool = ["x"] + [(c,) for c in CONSTS]
+    pool = [(c,) for c in CONSTS]
     dist = [{s: 0}, {t: 0}]
     heap = [[(0, 0, s)], [(0, 0, t)]]
     done = [set(), set()]
