@@ -23,6 +23,7 @@
 - [실험 4a: 실제 Lean 증명을 공리 조각까지 풀기](experiments/lean_unfold/README.md): Lean 커널이 검사한 증명 항은 공리 조각을 세 가지 이음새로 끼운 나무이고, `i(i(x)) = x`는 풀면 공리 조각 32개
 - [실험 4b: 모양을 벡터로, 맞물림을 내적으로, 붙이기를 외적으로](experiments/vector_docking/README.md): 기호 계산과 100% 일치, 2,048차원으로 압축해도 판정 완벽
 - [실험 5: 유명한 작은 정리부터](experiments/famous_theorems/README.md): 피타고라스, 코사인 법칙, 탈레스를 내적 공리로 증명하고 Lean 커널 검사 통과, 그린 정리까지의 단계 계획
+- [실험 6: Stable Diffusion 방식으로 증명의 밑그림 그리기](experiments/diffusion_sketch/README.md): 학습한 중간 지점을 길잡이로 쓰면 만든 식이 접합면 탐색의 22%로 줄어듦. 단, 확산을 쓰지 않은 모델도 같은 성능
 
 ## 현재 판단
 

@@ -6,7 +6,7 @@
 
 | 에이전트 | 맡은 일 |
 | --- | --- |
-| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`) |
+| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 쉬운 설명서(`docs/easy-guide.md`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -23,6 +23,7 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-02 | Claude | 실험 6: 확산 모델이 그린 증명 밑그림으로 탐색 이끌기(저장소 주인 제안), 기초부터 푼 쉬운 설명서 작성 |
 | 2027-01-02 | Claude | 실험 5 재측정: 수와 벡터를 구분하지 않던 오류를 고치고 모든 수치를 다시 잼(결론의 방향은 유지) |
 | 2027-01-02 | Claude | 실험 5 정정: 탈레스가 느렸던 원인은 결합 값이 아니라 넓힐 쪽을 고르는 규칙(저장소 주인 질문으로 재측정) |
 | 2027-01-01 | Claude | 실험 5: 내적 공리로 피타고라스, 코사인 법칙, 탈레스 증명(Lean 검사 통과), 그린 정리까지의 단계 계획(저장소 주인 지시) |
