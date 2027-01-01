@@ -6,7 +6,7 @@
 
 | 에이전트 | 맡은 일 |
 | --- | --- |
-| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`) |
+| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -23,6 +23,7 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-01 | Claude | 실험 2: 군론·페아노 산술 공리(변수, 대입)에서 한 방향·양방향 탐색, 정리를 새 공리로 추가하는 규칙 실험 |
 | 2027-01-01 | Claude | 실험 1: 방사형·트리·양방향 탐색 비교 코드와 결과 추가, 이 안내 문서 추가 |
 | 2026-12-31 | Claude | 선행연구 조사를 `docs/`로 옮기고 라이선스 추가 |
 | 2026-12-31 | qkaTlehdrnf | 저장소 생성, README와 선행연구 조사 업로드 |
