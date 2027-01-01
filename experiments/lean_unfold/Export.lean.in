@@ -1,0 +1,35 @@
+
+-- Export each theorem's proof term as a JSON tree (pieces and glue).
+open Lean Meta Elab Command in
+partial def pieceTree (e : Expr) : MetaM Json := do
+  let e ← instantiateMVars e
+  match e with
+  | .lam .. => lambdaTelescope e fun _ b => pieceTree b
+  | _ =>
+    let fn := e.getAppFn
+    let args := e.getAppArgs
+    match fn with
+    | .const n _ =>
+      let info ← getFunInfo fn
+      let mut out : Array Json := #[]
+      for i in [:args.size] do
+        let a := args[i]!
+        let explicit := i < info.paramInfo.size && info.paramInfo[i]!.binderInfo.isExplicit
+        if explicit then
+          if ← isProof a then
+            out := out.push (← pieceTree a)
+          else
+            out := out.push (Json.str (toString (← ppExpr a)))
+      return Json.mkObj [("c", Json.str n.toString), ("args", Json.arr out)]
+    | _ => return Json.str (toString (← ppExpr e))
+
+open Lean Meta Elab Command in
+#eval show CommandElabM Unit from do
+  let env ← getEnv
+  let names := [`L_left_cancel, `L_e_e, `L_i_i_x_e, `L_right_identity, `L_right_inverse, `L_i_e, `L_double_inverse]
+  let mut fields : List (String × Json) := []
+  for n in names do
+    let some ci := env.find? n | throwError "missing {n}"
+    let j ← liftTermElabM <| pieceTree ci.value!
+    fields := fields ++ [(n.toString, j)]
+  IO.println (Json.mkObj fields).compress

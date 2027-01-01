@@ -6,7 +6,7 @@
 
 | 에이전트 | 맡은 일 |
 | --- | --- |
-| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`) |
+| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -23,6 +23,7 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-01 | Claude | 실험 4: Lean 증명을 공리 조각까지 풀기, 모양 벡터·내적(맞물림)·외적(붙이기) 표현 검증(저장소 주인 질문) |
 | 2027-01-01 | Claude | 실험 3: 공리를 접합면이 있는 조각으로 보는 분석(저장소 주인 제안), 접합면 유도 탐색, 증명 조립 그림 |
 | 2027-01-01 | Claude | 실험 2: 군론·페아노 산술 공리(변수, 대입)에서 한 방향·양방향 탐색, 정리를 새 공리로 추가하는 규칙 실험 |
 | 2027-01-01 | Claude | 실험 1: 방사형·트리·양방향 탐색 비교 코드와 결과 추가, 이 안내 문서 추가 |
