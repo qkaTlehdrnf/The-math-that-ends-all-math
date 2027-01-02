@@ -1,0 +1,682 @@
+[
+ {
+  "id": "R1-T01",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10021,
+    "opened": [
+     213,
+     154
+    ],
+    "deepest": [
+     7,
+     6
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vneg(a), vneg(b))",
+    "steps_from_left": 0,
+    "from_right": "dot(a, b)",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10008,
+    "opened": [
+     203,
+     167
+    ],
+    "deepest": [
+     6,
+     5
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vneg(a), vneg(b))",
+    "steps_from_left": 0,
+    "from_right": "dot(a, b)",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T02",
+  "kind": "false",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10012,
+    "opened": [
+     170,
+     155
+    ],
+    "deepest": [
+     6,
+     6
+    ],
+    "different_summands": 1,
+    "from_left": "dot(a, b)",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10001,
+    "opened": [
+     219,
+     145
+    ],
+    "deepest": [
+     5,
+     5
+    ],
+    "different_summands": 1,
+    "from_left": "dot(a, b)",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T04",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10002,
+    "opened": [
+     177,
+     220
+    ],
+    "deepest": [
+     6,
+     7
+    ],
+    "different_summands": 1,
+    "from_left": "dot(a, b)",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10003,
+    "opened": [
+     208,
+     167
+    ],
+    "deepest": [
+     5,
+     5
+    ],
+    "different_summands": 1,
+    "from_left": "dot(a, b)",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T05",
+  "kind": "false",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10000,
+    "opened": [
+     171,
+     163
+    ],
+    "deepest": [
+     8,
+     7
+    ],
+    "different_summands": 1,
+    "from_left": "(dot(a, a) + dot(vadd(vadd(b, vneg(vadd(a, a))), b), b))",
+    "steps_from_left": 7,
+    "from_right": "dot(a, a)",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10002,
+    "opened": [
+     172,
+     124
+    ],
+    "deepest": [
+     5,
+     5
+    ],
+    "different_summands": 2,
+    "from_left": "((dot(a, a) + dot(b, b)) + dot(vadd(vneg(vadd(a, a)), b), b))",
+    "steps_from_left": 5,
+    "from_right": "dot(a, a)",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T07",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10021,
+    "opened": [
+     220,
+     145
+    ],
+    "deepest": [
+     6,
+     5
+    ],
+    "different_summands": 3,
+    "from_left": "((dot(a, vadd(b, vneg(p))) + dot(b, vadd(p, vneg(a)))) + dot(p, vadd(a, vneg(b))))",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 9980,
+    "opened": [
+     226,
+     122
+    ],
+    "deepest": [
+     6,
+     5
+    ],
+    "different_summands": 3,
+    "from_left": "((dot(a, vadd(b, vneg(p))) + dot(b, vadd(p, vneg(a)))) + dot(p, vadd(a, vneg(b))))",
+    "steps_from_left": 0,
+    "from_right": "0",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T08",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10043,
+    "opened": [
+     177,
+     164
+    ],
+    "deepest": [
+     6,
+     7
+    ],
+    "different_summands": 2,
+    "from_left": "dot(b, b)",
+    "steps_from_left": 0,
+    "from_right": "(dot(a, a) + (dot(b, b) + dot(vneg(a), b)))",
+    "steps_from_right": 7
+   },
+   {
+    "method": "docking",
+    "made": 9970,
+    "opened": [
+     135,
+     170
+    ],
+    "deepest": [
+     5,
+     5
+    ],
+    "different_summands": 2,
+    "from_left": "dot(b, b)",
+    "steps_from_left": 0,
+    "from_right": "(dot(a, a) + (dot(b, b) + dot(vadd(a, vneg(vadd(b, b))), a)))",
+    "steps_from_right": 5
+   }
+  ]
+ },
+ {
+  "id": "R1-T09",
+  "kind": "false",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10000,
+    "opened": [
+     144,
+     173
+    ],
+    "deepest": [
+     6,
+     8
+    ],
+    "different_summands": 2,
+    "from_left": "(dot(vadd(a, b), vadd(a, b)) + ((dot(a, a) + dot(b, b)) + neg(dot(vadd(a, a), b))))",
+    "steps_from_left": 2,
+    "from_right": "(dot(a, a) + dot(b, b))",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10054,
+    "opened": [
+     214,
+     116
+    ],
+    "deepest": [
+     4,
+     4
+    ],
+    "different_summands": 2,
+    "from_left": "((dot(a, a) + dot(b, b)) + (dot(a, a) + dot(b, b)))",
+    "steps_from_left": 4,
+    "from_right": "(dot(a, a) + dot(b, b))",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T10",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10006,
+    "opened": [
+     205,
+     304
+    ],
+    "deepest": [
+     7,
+     9
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vadd(a, a), b)",
+    "steps_from_left": 1,
+    "from_right": "dot(b, b)",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 9999,
+    "opened": [
+     508,
+     401
+    ],
+    "deepest": [
+     8,
+     7
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vadd(a, a), b)",
+    "steps_from_left": 1,
+    "from_right": "dot(b, b)",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T12",
+  "kind": "false",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10077,
+    "opened": [
+     330,
+     94
+    ],
+    "deepest": [
+     9,
+     4
+    ],
+    "different_summands": 1,
+    "from_left": "((((dot(a, a) + dot(b, b)) + 0) + dot(p, p)) + dot(vadd(vadd(a, b), a), p))",
+    "steps_from_left": 9,
+    "from_right": "((dot(a, a) + dot(b, b)) + dot(p, p))",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 9932,
+    "opened": [
+     477,
+     146
+    ],
+    "deepest": [
+     6,
+     4
+    ],
+    "different_summands": 2,
+    "from_left": "(((dot(a, a) + dot(b, b)) + (0 + dot(a, b))) + dot(vadd(p, vadd(vadd(a, b), vadd(a, b))), p))",
+    "steps_from_left": 6,
+    "from_right": "(((dot(a, a) + dot(b, b)) + dot(p, p)) + dot(a, b))",
+    "steps_from_right": 2
+   }
+  ]
+ },
+ {
+  "id": "R1-T13",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10002,
+    "opened": [
+     154,
+     150
+    ],
+    "deepest": [
+     7,
+     8
+    ],
+    "different_summands": 2,
+    "from_left": "(dot(a, a) + ((dot(p, p) + dot(b, b)) + neg(dot(vadd(p, p), b))))",
+    "steps_from_left": 2,
+    "from_right": "(((dot(p, p) + dot(a, a)) + neg(dot(vadd(p, p), a))) + dot(b, b))",
+    "steps_from_right": 2
+   },
+   {
+    "method": "docking",
+    "made": 10052,
+    "opened": [
+     162,
+     161
+    ],
+    "deepest": [
+     5,
+     5
+    ],
+    "different_summands": 2,
+    "from_left": "(dot(a, a) + ((dot(p, p) + dot(b, b)) + neg(dot(vadd(p, p), b))))",
+    "steps_from_left": 2,
+    "from_right": "(((dot(p, p) + dot(a, a)) + neg(dot(vadd(p, p), a))) + dot(b, b))",
+    "steps_from_right": 2
+   }
+  ]
+ },
+ {
+  "id": "R1-T14",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10024,
+    "opened": [
+     127,
+     126
+    ],
+    "deepest": [
+     6,
+     6
+    ],
+    "different_summands": 0,
+    "from_left": "((dot(p, p) + dot(a, a)) + dot(b, b))",
+    "steps_from_left": 6,
+    "from_right": "((dot(p, p) + dot(b, b)) + dot(a, a))",
+    "steps_from_right": 6
+   },
+   {
+    "method": "docking",
+    "made": 9978,
+    "opened": [
+     135,
+     135
+    ],
+    "deepest": [
+     4,
+     4
+    ],
+    "different_summands": 0,
+    "from_left": "(((dot(p, p) + dot(a, a)) + neg(0)) + dot(b, b))",
+    "steps_from_left": 4,
+    "from_right": "(((dot(p, p) + dot(b, b)) + neg(0)) + dot(a, a))",
+    "steps_from_right": 4
+   }
+  ]
+ },
+ {
+  "id": "R1-T15",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10010,
+    "opened": [
+     271,
+     147
+    ],
+    "deepest": [
+     8,
+     5
+    ],
+    "different_summands": 1,
+    "from_left": "dot(vadd(p, p), vadd(a, vneg(b)))",
+    "steps_from_left": 1,
+    "from_right": "0",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 10010,
+    "opened": [
+     247,
+     123
+    ],
+    "deepest": [
+     7,
+     5
+    ],
+    "different_summands": 1,
+    "from_left": "dot(vadd(p, p), vadd(a, vneg(b)))",
+    "steps_from_left": 1,
+    "from_right": "0",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T16",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10005,
+    "opened": [
+     256,
+     240
+    ],
+    "deepest": [
+     10,
+     9
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vadd(a, a), b)",
+    "steps_from_left": 1,
+    "from_right": "dot(vadd(b, b), p)",
+    "steps_from_right": 1
+   },
+   {
+    "method": "docking",
+    "made": 9997,
+    "opened": [
+     351,
+     350
+    ],
+    "deepest": [
+     7,
+     7
+    ],
+    "different_summands": 2,
+    "from_left": "dot(vadd(a, a), b)",
+    "steps_from_left": 1,
+    "from_right": "dot(vadd(b, b), p)",
+    "steps_from_right": 1
+   }
+  ]
+ },
+ {
+  "id": "R1-T17",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10026,
+    "opened": [
+     217,
+     148
+    ],
+    "deepest": [
+     9,
+     7
+    ],
+    "different_summands": 3,
+    "from_left": "(dot(p, p) + dot(vadd(p, vneg(vadd(a, b))), vadd(p, vneg(vadd(a, b)))))",
+    "steps_from_left": 0,
+    "from_right": "((dot(p, p) + dot(vadd(a, vneg(vadd(p, p))), a)) + dot(vadd(p, vneg(b)), vadd(p, vneg(b))))",
+    "steps_from_right": 5
+   },
+   {
+    "method": "docking",
+    "made": 10002,
+    "opened": [
+     270,
+     210
+    ],
+    "deepest": [
+     5,
+     4
+    ],
+    "different_summands": 3,
+    "from_left": "(dot(p, p) + dot(vadd(p, vneg(vadd(a, b))), vadd(p, vneg(vadd(a, b)))))",
+    "steps_from_left": 0,
+    "from_right": "((dot(p, p) + dot(vadd(vneg(a), vadd(p, p)), vneg(a))) + dot(vadd(p, vneg(b)), vadd(p, vneg(b))))",
+    "steps_from_right": 4
+   }
+  ]
+ },
+ {
+  "id": "R1-T18",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10123,
+    "opened": [
+     37,
+     33
+    ],
+    "deepest": [
+     8,
+     3
+    ],
+    "different_summands": 0,
+    "from_left": "((((dot(a, a) + dot(b, b)) + (dot(a, b) + dot(a, b))) + dot(p, p)) + ((dot(a, p) + dot(b, p)) + (dot(a, p) + dot(b, p))))",
+    "steps_from_left": 4,
+    "from_right": "(((dot(a, a) + dot(b, b)) + dot(p, p)) + (((dot(a, b) + dot(b, p)) + dot(p, a)) + ((dot(a, b) + dot(b, p)) + dot(p, a))))",
+    "steps_from_right": 0
+   },
+   {
+    "method": "docking",
+    "made": 9912,
+    "opened": [
+     116,
+     32
+    ],
+    "deepest": [
+     5,
+     3
+    ],
+    "different_summands": 0,
+    "from_left": "((((dot(a, a) + dot(b, b)) + (dot(a, b) + dot(a, b))) + dot(p, p)) + ((dot(a, p) + dot(b, p)) + (dot(a, p) + dot(b, p))))",
+    "steps_from_left": 4,
+    "from_right": "(((dot(a, a) + dot(b, b)) + dot(p, p)) + (((dot(a, b) + dot(b, p)) + dot(p, a)) + ((dot(a, b) + dot(b, p)) + dot(p, a))))",
+    "steps_from_right": 0
+   }
+  ]
+ },
+ {
+  "id": "R1-T19",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10007,
+    "opened": [
+     190,
+     291
+    ],
+    "deepest": [
+     7,
+     8
+    ],
+    "different_summands": 3,
+    "from_left": "((dot(vadd(a, b), vadd(a, b)) + ((dot(b, b) + dot(p, p)) + (dot(b, p) + dot(a, p)))) + dot(vadd(p, a), vadd(p, a)))",
+    "steps_from_left": 3,
+    "from_right": "(((dot(vadd(a, b), vadd(a, b)) + dot(p, p)) + (0 + (dot(a, p) + dot(b, p)))) + dot(vadd(vadd(a, b), p), vadd(vadd(a, b), p)))",
+    "steps_from_right": 6
+   },
+   {
+    "method": "docking",
+    "made": 10005,
+    "opened": [
+     164,
+     334
+    ],
+    "deepest": [
+     4,
+     5
+    ],
+    "different_summands": 3,
+    "from_left": "((dot(vadd(a, b), vadd(a, b)) + ((dot(b, b) + dot(p, p)) + (dot(b, p) + dot(b, p)))) + dot(vadd(p, a), vadd(p, a)))",
+    "steps_from_left": 1,
+    "from_right": "(((dot(vadd(a, b), vadd(a, b)) + dot(p, p)) + ((0 + dot(b, p)) + (0 + dot(b, p)))) + dot(vadd(vadd(a, b), p), vadd(vadd(a, b), p)))",
+    "steps_from_right": 5
+   }
+  ]
+ },
+ {
+  "id": "R1-T20",
+  "kind": "true",
+  "attempts": [
+   {
+    "method": "goal",
+    "made": 10056,
+    "opened": [
+     152,
+     96
+    ],
+    "deepest": [
+     6,
+     9
+    ],
+    "different_summands": 3,
+    "from_left": "(dot(vadd(vadd(b, b), vneg(a)), vadd(vadd(b, b), vneg(a))) + dot(vadd(vadd(a, a), vneg(b)), vadd(vadd(a, a), vneg(b))))",
+    "steps_from_left": 0,
+    "from_right": "dot(vadd(vadd(vadd(vadd(vadd(a, vneg(b)), vadd(a, vneg(b))), vadd(a, vneg(b))), vadd(a, vneg(b))), vadd(a, vneg(b))), vadd(a, vneg(b)))",
+    "steps_from_right": 4
+   },
+   {
+    "method": "docking",
+    "made": 9960,
+    "opened": [
+     137,
+     103
+    ],
+    "deepest": [
+     4,
+     3
+    ],
+    "different_summands": 4,
+    "from_left": "(dot(vadd(vadd(b, b), vneg(a)), vadd(vadd(b, b), vneg(a))) + dot(vadd(vadd(a, a), vneg(b)), vadd(vadd(a, a), vneg(b))))",
+    "steps_from_left": 0,
+    "from_right": "(dot(vadd(vadd(a, vneg(b)), vadd(a, vneg(b))), vadd(vadd(a, vneg(b)), vadd(a, vneg(b)))) + dot(vadd(a, vneg(b)), vadd(a, vneg(b))))",
+    "steps_from_right": 2
+   }
+  ]
+ }
+]

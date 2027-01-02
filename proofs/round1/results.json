@@ -1,0 +1,719 @@
+{
+ "rules_commit": "271f13b",
+ "method_commit": "12ad6ef",
+ "cases": "round1/test.json",
+ "total_terms_allowed": 20000,
+ "attempts": [
+  {
+   "method": "goal",
+   "price": 6,
+   "weight": 10.0,
+   "near": 0.5,
+   "budget": 10000
+  },
+  {
+   "method": "docking",
+   "price": 6,
+   "weight": 0.0,
+   "near": 1.0,
+   "budget": 10000
+  }
+ ],
+ "results": [
+  {
+   "id": "R1-T01",
+   "name_ko": "둘 다 뒤집어도 내적은 같다",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.54,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10021
+    ],
+    [
+     "docking",
+     10008
+    ]
+   ],
+   "terms_total": 20029,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T02",
+   "name_ko": "마름모는 정사각형",
+   "kind": "false",
+   "hints": [],
+   "seconds": 0.9,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10012
+    ],
+    [
+     "docking",
+     10001
+    ]
+   ],
+   "terms_total": 20013,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T03",
+   "name_ko": "내적이 같으면 차와 수직",
+   "kind": "true",
+   "hints": [],
+   "seconds": 0.18,
+   "solved": true,
+   "method": "goal",
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     1773
+    ]
+   ],
+   "terms_total": 1773,
+   "steps": 7,
+   "proof": [
+    {
+     "use": "D2",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "v": "vadd(a, vneg(b))",
+      "u": "p"
+     },
+     "gives": "dot(vadd(a, vneg(b)), p)"
+    },
+    {
+     "use": "D1",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "w": "p",
+      "v": "vneg(b)",
+      "u": "a"
+     },
+     "gives": "(dot(a, p) + dot(vneg(b), p))"
+    },
+    {
+     "use": "D3",
+     "direction": "->",
+     "path": [
+      2
+     ],
+     "with": {
+      "v": "p",
+      "u": "b"
+     },
+     "gives": "(dot(a, p) + neg(dot(b, p)))"
+    },
+    {
+     "use": "D2",
+     "direction": "->",
+     "path": [
+      2,
+      1
+     ],
+     "with": {
+      "v": "p",
+      "u": "b"
+     },
+     "gives": "(dot(a, p) + neg(dot(p, b)))"
+    },
+    {
+     "use": "H1",
+     "direction": "<-",
+     "path": [
+      2,
+      1
+     ],
+     "with": {},
+     "gives": "(dot(a, p) + neg(dot(p, a)))"
+    },
+    {
+     "use": "D2",
+     "direction": "->",
+     "path": [
+      1
+     ],
+     "with": {
+      "v": "p",
+      "u": "a"
+     },
+     "gives": "(dot(p, a) + neg(dot(p, a)))"
+    },
+    {
+     "use": "S4",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "x": "dot(p, a)"
+     },
+     "gives": "0"
+    }
+   ]
+  },
+  {
+   "id": "R1-T04",
+   "name_ko": "삼수선의 정리",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.06,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10002
+    ],
+    [
+     "docking",
+     10003
+    ]
+   ],
+   "terms_total": 20005,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T05",
+   "name_ko": "차의 길이를 길이의 차로 셈하기",
+   "kind": "false",
+   "hints": [],
+   "seconds": 1.86,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10000
+    ],
+    [
+     "docking",
+     10002
+    ]
+   ],
+   "terms_total": 20002,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T06",
+   "name_ko": "거리는 어느 쪽에서 재도 같다",
+   "kind": "true",
+   "hints": [],
+   "seconds": 0.12,
+   "solved": true,
+   "method": "goal",
+   "rules_used": [
+    "SQ_SUB"
+   ],
+   "terms_made": [
+    [
+     "goal",
+     1429
+    ]
+   ],
+   "terms_total": 1429,
+   "steps": 5,
+   "proof": [
+    {
+     "use": "SQ_SUB",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "v": "b",
+      "u": "a"
+     },
+     "gives": "((dot(a, a) + dot(b, b)) + neg((dot(a, b) + dot(a, b))))"
+    },
+    {
+     "use": "D2",
+     "direction": "->",
+     "path": [
+      2,
+      1,
+      2
+     ],
+     "with": {
+      "v": "b",
+      "u": "a"
+     },
+     "gives": "((dot(a, a) + dot(b, b)) + neg((dot(a, b) + dot(b, a))))"
+    },
+    {
+     "use": "S2",
+     "direction": "<-",
+     "path": [
+      1
+     ],
+     "with": {
+      "y": "dot(a, a)",
+      "x": "dot(b, b)"
+     },
+     "gives": "((dot(b, b) + dot(a, a)) + neg((dot(a, b) + dot(b, a))))"
+    },
+    {
+     "use": "D2",
+     "direction": "<-",
+     "path": [
+      2,
+      1,
+      1
+     ],
+     "with": {
+      "v": "a",
+      "u": "b"
+     },
+     "gives": "((dot(b, b) + dot(a, a)) + neg((dot(b, a) + dot(b, a))))"
+    },
+    {
+     "use": "SQ_SUB",
+     "direction": "<-",
+     "path": [],
+     "with": {
+      "v": "a",
+      "u": "b"
+     },
+     "gives": "dot(vadd(b, vneg(a)), vadd(b, vneg(a)))"
+    }
+   ]
+  },
+  {
+   "id": "R1-T07",
+   "name_ko": "수심의 항등식",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.63,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10021
+    ],
+    [
+     "docking",
+     9980
+    ]
+   ],
+   "terms_total": 20001,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T08",
+   "name_ko": "직각 꼭짓점이 a인 피타고라스",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.6,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10043
+    ],
+    [
+     "docking",
+     9970
+    ]
+   ],
+   "terms_total": 20013,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T09",
+   "name_ko": "두 배를 빠뜨린 평행사변형 법칙",
+   "kind": "false",
+   "hints": [],
+   "seconds": 2.35,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10000
+    ],
+    [
+     "docking",
+     10054
+    ]
+   ],
+   "terms_total": 20054,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T10",
+   "name_ko": "정삼각형의 내적",
+   "kind": "true",
+   "hints": [],
+   "seconds": 3.17,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10006
+    ],
+    [
+     "docking",
+     9999
+    ]
+   ],
+   "terms_total": 20005,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T11",
+   "name_ko": "접선과 할선의 정리 (지름을 지날 때)",
+   "kind": "true",
+   "hints": [],
+   "seconds": 0.03,
+   "solved": true,
+   "method": "goal",
+   "rules_used": [
+    "NEG_ZERO",
+    "SUM_DIFF"
+   ],
+   "terms_made": [
+    [
+     "goal",
+     239
+    ]
+   ],
+   "terms_total": 239,
+   "steps": 10,
+   "proof": [
+    {
+     "use": "D1",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "w": "vadd(p, vneg(b))",
+      "v": "vneg(b)",
+      "u": "p"
+     },
+     "gives": "(dot(p, vadd(p, vneg(b))) + dot(vneg(b), vadd(p, vneg(b))))"
+    },
+    {
+     "use": "D3",
+     "direction": "->",
+     "path": [
+      2
+     ],
+     "with": {
+      "v": "vadd(p, vneg(b))",
+      "u": "b"
+     },
+     "gives": "(dot(p, vadd(p, vneg(b))) + neg(dot(b, vadd(p, vneg(b)))))"
+    },
+    {
+     "use": "H2",
+     "direction": "->",
+     "path": [
+      2,
+      1
+     ],
+     "with": {},
+     "gives": "(dot(p, vadd(p, vneg(b))) + neg(0))"
+    },
+    {
+     "use": "NEG_ZERO",
+     "direction": "->",
+     "path": [
+      2
+     ],
+     "with": {},
+     "gives": "(dot(p, vadd(p, vneg(b))) + 0)"
+    },
+    {
+     "use": "H2",
+     "direction": "<-",
+     "path": [
+      2
+     ],
+     "with": {},
+     "gives": "(dot(p, vadd(p, vneg(b))) + dot(b, vadd(p, vneg(b))))"
+    },
+    {
+     "use": "D1",
+     "direction": "<-",
+     "path": [],
+     "with": {
+      "w": "vadd(p, vneg(b))",
+      "v": "b",
+      "u": "p"
+     },
+     "gives": "dot(vadd(p, b), vadd(p, vneg(b)))"
+    },
+    {
+     "use": "SUM_DIFF",
+     "direction": "->",
+     "path": [],
+     "with": {
+      "v": "b",
+      "u": "p"
+     },
+     "gives": "(dot(p, p) + neg(dot(b, b)))"
+    },
+    {
+     "use": "H1",
+     "direction": "<-",
+     "path": [
+      2,
+      1
+     ],
+     "with": {},
+     "gives": "(dot(p, p) + neg(dot(a, a)))"
+    },
+    {
+     "use": "SUM_DIFF",
+     "direction": "<-",
+     "path": [],
+     "with": {
+      "v": "a",
+      "u": "p"
+     },
+     "gives": "dot(vadd(p, a), vadd(p, vneg(a)))"
+    },
+    {
+     "use": "D2",
+     "direction": "<-",
+     "path": [],
+     "with": {
+      "v": "vadd(p, a)",
+      "u": "vadd(p, vneg(a))"
+     },
+     "gives": "dot(vadd(p, vneg(a)), vadd(p, a))"
+    }
+   ]
+  },
+  {
+   "id": "R1-T12",
+   "name_ko": "직각이 하나 빠진 상자의 대각선",
+   "kind": "false",
+   "hints": [],
+   "seconds": 2.3,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10077
+    ],
+    [
+     "docking",
+     9932
+    ]
+   ],
+   "terms_total": 20009,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T13",
+   "name_ko": "대각선이 수직인 사각형",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.99,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10002
+    ],
+    [
+     "docking",
+     10052
+    ]
+   ],
+   "terms_total": 20054,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T14",
+   "name_ko": "수선의 발에서 잰 두 빗변",
+   "kind": "true",
+   "hints": [],
+   "seconds": 2.09,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10024
+    ],
+    [
+     "docking",
+     9978
+    ]
+   ],
+   "terms_total": 20002,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T15",
+   "name_ko": "연꼴의 두 대각선은 수직",
+   "kind": "true",
+   "hints": [],
+   "seconds": 1.62,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10010
+    ],
+    [
+     "docking",
+     10010
+    ]
+   ],
+   "terms_total": 20020,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T16",
+   "name_ko": "길이가 같은 현은 중심각이 같다",
+   "kind": "true",
+   "hints": [],
+   "seconds": 2.05,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10005
+    ],
+    [
+     "docking",
+     9997
+    ]
+   ],
+   "terms_total": 20002,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T17",
+   "name_ko": "영국 국기 정리",
+   "kind": "true",
+   "hints": [],
+   "seconds": 3.16,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10026
+    ],
+    [
+     "docking",
+     10002
+    ]
+   ],
+   "terms_total": 20028,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T18",
+   "name_ko": "세 화살표의 합의 제곱",
+   "kind": "true",
+   "hints": [],
+   "seconds": 2.25,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10123
+    ],
+    [
+     "docking",
+     9912
+    ]
+   ],
+   "terms_total": 20035,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T19",
+   "name_ko": "상자의 면 대각선과 공간 대각선",
+   "kind": "true",
+   "hints": [],
+   "seconds": 4.11,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10007
+    ],
+    [
+     "docking",
+     10005
+    ]
+   ],
+   "terms_total": 20012,
+   "steps": null,
+   "proof": null
+  },
+  {
+   "id": "R1-T20",
+   "name_ko": "직각삼각형의 두 중선",
+   "kind": "true",
+   "hints": [],
+   "seconds": 3.03,
+   "solved": false,
+   "method": null,
+   "rules_used": [],
+   "terms_made": [
+    [
+     "goal",
+     10056
+    ],
+    [
+     "docking",
+     9960
+    ]
+   ],
+   "terms_total": 20016,
+   "steps": null,
+   "proof": null
+  }
+ ]
+}
