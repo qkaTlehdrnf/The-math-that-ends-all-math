@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>식을 숫자로 증명하기</title>
+<meta name="claude:search" content="수학 식을 0과 1로 적고, 공식을 숫자 표(행렬)로 바꿔 증명하는 방법을 기초부터 보여 주는 한국어 설명 자료. 나무 그림, 표, 행렬을 눌러 가며 a + 0 = a와 피타고라스 정리를 계산해 본다. 마지막에 1000문제 중 가장 어려운 10문제가 있다. 노란 바탕의 그림 위주 학습 페이지.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171f);--ink:light-dark(#171a2b,#f3f1ea);--sun:light-dark(#ffd43b,#3d3208);--soft:light-dark(#fff4c7,#242218);--blue:light-dark(#1f3fbf,#9db2ff);--red:light-dark(#d9291c,#ff8a78);--line:light-dark(#171a2b,#f3f1ea);--faint:light-dark(#6a6c78,#a9abb8);--on:light-dark(#fff,#15171f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}
+.sun{background:var(--sun)}.soft{background:var(--soft)}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px}
+p{margin:0 0 14px;max-width:38em}.band>p{max-width:1080px}.band>p>span{display:block;max-width:38em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 48px;align-items:center}
+.scroll{overflow-x:auto}
+svg{display:block;margin-inline:auto}svg text{text-anchor:middle;dominant-baseline:central;fill:var(--ink)}
+.sym{font:26px Jua,sans-serif}.sym.pt{font-size:52px}.at{font:13px "Noto Sans KR",sans-serif}
+.node circle{fill:var(--bg);stroke:var(--line);stroke-width:2.5}.node.hit circle{fill:var(--blue)}.node.hit .sym{fill:var(--on)}.node.bad circle{fill:var(--red)}.node.bad .sym{fill:var(--on)}.node[data-p]{cursor:pointer}
+table{border-collapse:collapse;margin-inline:auto;font-variant-numeric:tabular-nums}
+th{font-weight:400;font-size:14px;padding:4px 6px;text-align:center}th.r{text-align:end;white-space:nowrap}
+td.c{width:40px;height:40px;text-align:center;border:1.5px solid var(--line);color:var(--faint);background:var(--bg)}
+td.c.on{background:var(--blue);color:var(--on);font-weight:700}
+.mat td.c{width:31px;height:34px;font-size:14px;border-width:1px}.mat th{font-size:13px;line-height:1.25;padding:3px 2px}
+.mat tr[data-r]{cursor:pointer}.mat tr.sel td.c{border-block:3px solid var(--red)}
+button{font:16px "Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:22px;min-height:44px;padding:6px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.say{font-size:17px;min-height:3.4em;margin-top:14px}.say b{color:var(--blue)}.no{color:var(--red);font-weight:700}
+.f{font:clamp(22px,4.6vw,30px)/1.4 Jua,sans-serif;margin:8px 0}
+.big{font:clamp(40px,9vw,68px)/1 Jua,sans-serif;color:var(--blue)}.big.no{color:var(--red);font-weight:400}
+ol{list-style:none;margin:0;padding:0}ol.ten>li{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:18px 0;border-top:2px solid var(--line)}
+ol.ten .n{font:30px/1.2 Jua,sans-serif;color:var(--blue)}ol.ten .open .n{color:var(--red)}
+.law{font-size:16px;overflow-wrap:anywhere}.law span{white-space:nowrap}.law i{font-style:normal;color:var(--faint);display:inline-block;width:3em}
+.bar{height:12px;background:var(--blue);margin:8px 0 2px}.small{font-size:14px;color:var(--faint);margin:0}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center}
+a{color:var(--blue)}
+@media(prefers-reduced-motion:no-preference){.node circle,td.c{transition:background .25s,fill .25s}}
+</style></head><body>
+
+<header class="band sun"><div class="two">
+<div><h1>식을 0과 1로 적으면 증명이 계산이 된다</h1>
+<p>학교에서 쓰는 식을 숫자로 바꾸고, 공식을 숫자 표로 바꿉니다. 그러면 공식을 쓰는 일이 곱셈이 됩니다. 아래 그림의 동그라미를 눌러 보세요.</p></div>
+<div><div id="heroTree"></div><p class="say" id="heroSay" aria-live="polite" style="text-align:center;margin-inline:auto"></p></div>
+</div></header>
+
+<section class="band"><h2>식은 나무 모양이다</h2><div class="two">
+<div><p>글자 순서만 보면 <b>(a + b) · c</b>와 <b>a + (b · c)</b>는 둘 다 a, b, c 순서입니다. 그런데 뜻은 다릅니다. 무엇을 <b>먼저</b> 계산하는지가 다르기 때문입니다.</p>
+<p>나무로 그리면 차이가 보입니다. <b>마지막에</b> 계산하는 기호가 맨 위에 오고, 그 기호가 쓰는 두 재료가 왼쪽과 오른쪽 아래에 달립니다. 그래서 자리 이름은 “몇 번째 글자”가 아니라 “맨 위, 왼쪽, 오른쪽”입니다.</p></div>
+<div class="vs"><div><div id="t1"></div>(a + b) · c</div><div><div id="t2"></div>a + (b · c)</div></div>
+</div></section>
+
+<section class="band soft"><h2>나무를 표로 옮긴다</h2>
+<p><span>표의 한 줄은 자리 하나입니다. 그 자리에 있는 기호의 칸에만 1을 쓰고 나머지는 0입니다. 한 자리에는 기호가 하나뿐이라 <b>한 줄에 1도 하나</b>입니다. 식이 깊어지면 자리가 늘어나니 <b>줄도 늘어납니다</b>.</span></p>
+<div class="row" id="pick"></div>
+<div class="two"><div id="tree"></div><div class="scroll" id="hot"></div></div>
+<p class="say"><span id="hotSay"></span></p></section>
+
+<section class="band"><h2>공식은 “이 모양을 저 모양으로”라는 지시다</h2><div class="two">
+<div><p>위의 표는 식 하나를 적은 것일 뿐, 공식은 아닙니다. 공식에는 <b>=</b>가 있습니다.</p>
+<p><b>x + 0 = x</b>는 모양이 두 개입니다. 왼쪽 모양을 찾으면 오른쪽 모양으로 바꿔도 된다는 뜻입니다. x는 <b>아무거나 들어가는 빈칸</b>입니다.</p>
+<p>그래서 공식 하나는 도구 두 개가 됩니다.</p>
+<p><b>검사 도구</b>: 이 식에 공식을 써도 되나?<br><b>바꾸는 도구</b>: 쓰면 무엇이 되나?</p></div>
+<div class="vs"><div><div id="f1"></div>이 모양이면</div><div><div id="f2"></div>이것으로</div></div>
+</div></section>
+
+<section class="band soft"><h2>검사 도구: 필요한 기호가 다 있는지 센다</h2>
+<p><span>x + 0 모양에서 꼭 있어야 하는 기호는 <b>맨 위의 +</b>와 <b>오른쪽의 0</b>, 두 개입니다. 왼쪽은 빈칸이라 보지 않습니다. 필요한 칸끼리 곱해서 더하면 몇 개가 있는지 나옵니다. 이 계산을 <b>내적</b>이라고 합니다.</span></p>
+<div class="row" id="pick2"></div><div class="two"><div id="fitTree"></div><div><div class="big" id="fitBig"></div><p class="say" id="fitSay" aria-live="polite"></p></div></div></section>
+
+<section class="band"><h2>바꾸는 도구: 1을 새 자리로 옮기는 표</h2>
+<p><span>x + 0을 x로 바꾸면, 왼쪽에 있던 것이 맨 위로 올라가고 +와 0은 사라집니다. 이 이사를 적은 표가 <b>행렬</b>입니다. 행렬의 한 줄은 “새 식의 이 칸은 옛 식의 어느 칸을 베껴 오나?”를 적은 것입니다. 행렬의 줄을 하나씩 눌러 계산을 확인해 보세요.</span></p>
+<div class="row" id="pick3"></div>
+<div class="scroll" id="mat"></div><p class="say"><span id="matSay" aria-live="polite"></span></p>
+<div class="two"><div class="vs"><div><div id="m1"></div>곱하기 전</div><div><div id="m2"></div>곱한 뒤</div></div>
+<div><p>표를 한 줄로 길게 편 것이 <b>벡터</b>입니다. 실제 프로그램도 이렇게 펴서 계산하고, 쓰이지 않는 칸은 아예 만들지 않습니다.</p><p>맨 앞의 <b>늘 1</b> 칸은 공식이 새 기호를 써 넣을 때 쓰는 칸입니다. 예를 들어 거꾸로 x를 x + 0으로 바꿀 때 없던 +와 0은 이 칸에서 나옵니다.</p></div></div></section>
+
+<section class="band sun"><h2>이어서 곱하면 증명이 된다: 피타고라스</h2>
+<p><span>목표는 “a와 b가 직각이면(a·b = 0) |a+b|² = |a|² + |b|²”입니다. |a|²은 a·a를 짧게 쓴 것입니다. 단계를 눌러 왼쪽 식이 오른쪽 식으로 바뀌는 것을 보세요.</span></p>
+<div class="row" id="steps"></div>
+<div class="two"><div class="scroll" id="pTree"></div><div><p class="f" id="pForm"></p><p class="say" id="pSay" aria-live="polite"></p></div></div>
+<button id="drop" aria-pressed="false">조건 a·b = 0을 빼 보기</button></section>
+
+<section class="band"><h2>그래서 무엇이 확인되나</h2><div class="two">
+<div><h3>공식 둘이면 충분한가</h3><p>행렬을 차례로 곱한 마지막 숫자가 목표의 숫자와 <b>모든 칸에서 같으면</b> 충분합니다. 단, 단계마다 검사 도구도 통과해야 합니다.</p></div>
+<div><h3>정말 다 필요한가</h3><p>하나를 뺐을 때 “나머지는 참인데 목표는 거짓”인 예가 있으면 꼭 필요합니다. 공식 1, 공식 2, 조건 모두 그런 예를 찾았습니다.</p></div>
+<div><h3>공식도 믿을 수 있나</h3><p>공식 1과 2는 처음엔 맞다고 <b>치고</b> 썼습니다. 그다음 같은 방법으로 공식 1과 2도 증명해야 끝납니다. 이것도 마쳤고, 증명 검사 프로그램 Lean이 통과시켰습니다.</p></div>
+<div><h3>컴퓨터가 진짜 찾는 것은</h3><p>검사와 곱셈은 금방 끝납니다. 어려운 일은 <b>어떤 공식을 어떤 차례로</b> 쓸지 찾는 것입니다. 아래 문제들이 어려운 것도 그래서입니다.</p></div>
+</div></section>
+
+<section class="band soft" id="hardest"><h2>1000문제 중 가장 어려웠던 10개</h2>
+<p><span>끝내 못 푼 5개와, 푼 것 가운데 증명이 가장 길었던 5개입니다. 길이는 중간 정리를 증명한 단계까지 더한 것입니다.</span></p>
+<p><span><b>◇는 무엇인가요?</b> 정해지지 않은 계산입니다. 더하기일 수도, 처음 보는 계산일 수도 있습니다. 아는 것은 “규칙” 하나뿐이고, 그것만으로 “목표”를 끌어내야 합니다. 규칙의 글자에는 무엇이든 넣을 수 있습니다.</span></p>
+<ol class="ten" id="ten"></ol>
+<p class="small">못 푼 5개도 참인 것은 이미 알려져 있습니다. 다른 증명 프로그램 Vampire가 증명했고, E라는 프로그램도 2초 안에 풀었습니다. 우리 방법이 정해 둔 시간 안에 못 찾은 것입니다. 문제 출처: Equational Theories Project, Lean Mathlib.</p>
+<p><a href="https://github.com/qkaTlehdrnf/The-math-that-ends-all-math/tree/main/experiments/benchmark">1000문제 전체 결과와 코드</a></p>
+<p class="small">저장소 주인과 여러 AI 에이전트가 함께 하는 연구이고, 이 자료는 Claude가 만들었습니다.</p></section>
+
+<script>{
+const $=i=>document.getElementById(i),V=t=>typeof t==='string';
+const SYM={dot:'·',vadd:'+',two:'2×'},s=f=>SYM[f]||f;
+// ---- 식: ['+',왼쪽,오른쪽], 빈칸은 문자열. 자리: [] 맨 위, [1] 왼쪽, [2] 오른쪽 (저장소의 matrices.py와 같은 계산)
+const nodes=(t,p=[])=>V(t)?[[p,t]]:[[p,t],...t.slice(1).flatMap((c,i)=>nodes(c,[...p,i+1]))];
+const key=(p,f)=>p.join('')+'|'+f,head=t=>V(t)?t:t[0];
+const vec=t=>nodes(t).map(([p,u])=>key(p,head(u)));
+function axes(ts){const m=new Map;ts.flatMap(t=>nodes(t)).forEach(([p,u])=>m.set(key(p,head(u)),[p,head(u)]));
+ return [[null,'1'],...[...m.values()].sort((a,b)=>a[0].length-b[0].length||a[0].join('').localeCompare(b[0].join(''))||(a[1]<b[1]?-1:1))]}
+const toVec=(ax,t)=>{const k=new Set(vec(t));return ax.map(([p,f],i)=>i?+k.has(key(p,f)):1)};
+const starts=(p,a)=>a.every((x,i)=>p[i]===x);
+function matrix(ax,L,R,at){const ix=new Map(ax.map(([p,f],i)=>[i?key(p,f):'1',i])),n=ax.length,M=ax.map(()=>Array(n).fill(0));M[0][0]=1;
+ const from={};nodes(L).forEach(([p,u])=>{if(V(u)&&!from[u])from[u]=p});
+ ax.forEach(([p],i)=>{if(i&&!starts(p,at))M[i][i]=1});
+ nodes(R).forEach(([b,u])=>{if(!V(u)){M[ix.get(key([...at,...b],u[0]))][0]=1;return}
+  const a=[...at,...from[u]];ax.forEach(([p,f],j)=>{if(j&&starts(p,a)){const k=ix.get(key([...at,...b,...p.slice(a.length)],f));if(k!=null)M[k][j]=1}})});return M}
+const mul=(M,x)=>M.map(r=>r.reduce((q,v,i)=>q+v*x[i],0));
+const fit=(L,t,at=[])=>{const k=new Set(vec(t)),need=nodes(L).filter(([,u])=>!V(u)).map(([p,u])=>[[...at,...p],u[0]]);return{need,got:need.filter(([p,f])=>k.has(key(p,f)))}};
+const place=p=>!p.length?'맨 위':p.map(x=>x==1?'왼쪽':'오른쪽').join('의 ');
+const short=p=>!p.length?'맨 위':p.length==1?(p[0]==1?'왼쪽':'오른쪽'):p.map(x=>x==1?'왼':'오').join('-');
+// ---- 그림
+function tree(el,t,o={}){const gap=o.gap||84,dy=o.dy||82,r=o.r||23,pos={};let n=0,deep=0;
+ const lay=(u,p)=>{deep=Math.max(deep,p.length);const ks=V(u)?[]:u.slice(1);const xs=ks.map((c,i)=>lay(c,[...p,i+1]));
+  const x=xs.length?(xs[0]+xs[xs.length-1])/2:(n++ +.5)*gap;pos[p.join('')]=[x,p.length*dy+r+(o.label===false?6:26)];return x};lay(t,[]);
+ const W=Math.max(n*gap,90),H=deep*dy+2*r+(o.label===false?12:52),dx=(W-n*gap)/2;
+ const N=nodes(t),xy=p=>{const[a,b]=pos[p.join('')];return[a+dx,b]};
+ el.innerHTML=`<svg width="${W}" height="${H}" role="img" aria-label="${o.name||'식의 나무 그림'}">`+N.filter(([p])=>p.length).map(([p])=>{const[a,b]=xy(p),[c,d]=xy(p.slice(0,-1));return`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="var(--line)" stroke-width="2.5"/>`}).join('')
+ +N.map(([p,u])=>{const[x,y]=xy(p),k=p.join(''),h=o.hit?.includes(k)?'hit':o.bad?.includes(k)?'bad':'';return`<g class="node ${h}" ${o.tap?`data-p="${k}" tabindex="0" role="button" aria-label="${place(p)}, ${s(head(u))}"`:''}><circle cx="${x}" cy="${y}" r="${r}" ${V(u)?'stroke-dasharray="5 4"':''}/><text class="sym ${s(head(u))=='·'?'pt':''}" x="${x}" y="${y+1}">${s(head(u))}</text>${o.label===false?'':`<text class="at" x="${x}" y="${p.length?y+r+13:y-r-12}">${short(p)}</text>`}</g>`}).join('')+'</svg>';
+ if(o.tap)el.querySelectorAll('[data-p]').forEach(g=>{const go=()=>o.tap(g.dataset.p);g.onclick=go;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go()}}})}
+function picks(el,names,go){el.innerHTML=names.map((n,i)=>`<button id="${el.id}-${i}" aria-pressed="${!i}">${n}</button>`).join('');
+ [...el.children].forEach((b,i)=>b.onclick=()=>{[...el.children].forEach(c=>c.setAttribute('aria-pressed',c==b));go(i)});go(0)}
+const a=['a'],b=['b'],c=['c'],O=['0'],P=(x,y)=>['+',x,y],T=(x,y)=>['·',x,y];
+// 첫 화면
+const H=P(a,O);function hero(k){tree($('heroTree'),H,{gap:130,r:30,dy:100,hit:[k],tap:hero,name:'a + 0의 나무 그림'});
+ const u=nodes(H).find(([p])=>p.join('')==k);$('heroSay').innerHTML=`<b>${place(u[0])}</b> 자리에 <b>${s(head(u[1]))}</b>가 있나요? 예 → <b>1</b>`}hero('');
+tree($('t1'),T(P(a,b),c),{gap:46,r:19,dy:62,label:false});tree($('t2'),P(a,T(b,c)),{gap:46,r:19,dy:62,label:false});
+// 표
+const EX=[['a + 0',P(a,O)],['(a · b) + 0',P(T(a,b),O)],['(a · b) + (b · a)',P(T(a,b),T(b,a))]];
+picks($('pick'),EX.map(e=>e[0]),i=>{const t=EX[i][1],N=nodes(t).sort((x,y)=>x[0].length-y[0].length||x[0].join('').localeCompare(y[0].join(''))),S=['+','·','a','b','0'].filter(f=>N.some(([,u])=>u[0]==f));
+ const draw=k=>{tree($('tree'),t,{gap:N.length>5?74:84,hit:k==null?[]:[k],tap:draw});
+  $('hot').innerHTML=`<table><tr><th></th>${S.map(f=>`<th>${f}</th>`).join('')}</tr>${N.map(([p,u])=>`<tr><th class="r">${p.join('')===k?'<b>'+place(p)+'</b>':place(p)}</th>${S.map(f=>`<td class="c ${u[0]==f?'on':''}">${+(u[0]==f)}</td>`).join('')}</tr>`).join('')}</table>`;
+  const u=N.find(([p])=>p.join('')===k);$('hotSay').innerHTML=(u?`<b>${place(u[0])}</b> 줄: ${S.map(f=>`${f}는 ${+(u[1][0]==f)}`).join(', ')}. `:'')+`자리가 ${N.length}개라서 ${N.length}줄입니다. 표만 보고도 원래 식을 그대로 다시 그릴 수 있습니다.`};draw('')});
+// 공식
+tree($('f1'),P('x',O),{gap:64,r:21,dy:76});tree($('f2'),'x',{gap:64,r:21});
+// 검사
+const L=P('x',O),FX=[['a + 0',P(a,O)],['(a · b) + 0',P(T(a,b),O)],['a + b',P(a,b)],['a · 0',T(a,O)]];
+picks($('pick2'),FX.map(e=>e[0]),i=>{const t=FX[i][1],f=fit(L,t),ok=f.got.length==2,K=q=>q.map(([p])=>p.join(''));
+ tree($('fitTree'),t,{hit:K(f.got),bad:K(f.need.filter(x=>!f.got.includes(x)))});$('fitBig').textContent=`2개 중 ${f.got.length}개`;$('fitBig').className='big'+(ok?'':' no');
+ $('fitSay').innerHTML=f.need.map(x=>`${place(x[0])}의 ${x[1]}: ${f.got.includes(x)?'있음 → 1':'<span class="no">없음 → 0</span>'}`).join('<br>')+`<br>${ok?'모두 있으니 공식을 <b>쓸 수 있습니다</b>.':'<span class="no">하나라도 없으면 쓸 수 없습니다.</span>'}`});
+// 행렬
+const MX=[['a + 0 → a',P(a,O),a],['(a · b) + 0 → a · b',P(T(a,b),O),T(a,b)]];
+picks($('pick3'),MX.map(e=>e[0]),i=>{const[,t,g]=MX[i],ax=axes([t,g]),M=matrix(ax,L,'x',[]),x=toVec(ax,t),y=mul(M,x),nm=j=>j?`${short(ax[j][0])}<br>${ax[j][1]}`:'늘<br>1',full=j=>j?`${place(ax[j][0])}에 ${ax[j][1]}`:'늘 1';
+ tree($('m1'),t,{gap:46,r:19,dy:62,label:false});tree($('m2'),g,{gap:46,r:19,dy:62,label:false});
+ const draw=r=>{$('mat').innerHTML=`<table class="mat"><tr><th></th><th colspan="${ax.length}">행렬 (옛 식의 어느 칸에서 베껴 오나)</th><th></th></tr><tr><th></th>${ax.map((_,j)=>`<th>${nm(j)}</th>`).join('')}<th>곱한<br>결과</th></tr><tr><th class="r">옛 식</th>${x.map(v=>`<td class="c ${v?'on':''}">${v}</td>`).join('')}<th></th></tr><tr><td style="height:10px"></td></tr>${M.map((m,k)=>`<tr data-r="${k}" tabindex="0" class="${k==r?'sel':''}"><th class="r">${k?short(ax[k][0])+' '+ax[k][1]:'늘 1'}</th>${m.map(v=>`<td class="c ${v?'on':''}">${v}</td>`).join('')}<td class="c ${y[k]?'on':''}">${y[k]}</td></tr>`).join('')}</table>`;
+  $('mat').querySelectorAll('[data-r]').forEach(e=>{e.onclick=()=>draw(+e.dataset.r);e.onkeydown=q=>{if(q.key=='Enter'){draw(+e.dataset.r);$('mat').querySelectorAll('[data-r]')[+e.dataset.r].focus()}}});
+  const src=M[r].findIndex(v=>v);$('matSay').innerHTML=`새 식의 “<b>${full(r)}</b>” 칸 = ${M[r].map((v,j)=>`${v}×${x[j]}`).join(' + ')} = <b>${y[r]}</b><br>`+(src<0?'이 줄은 모두 0이라 아무것도 베껴 오지 않습니다. 그래서 새 식에서 사라집니다.':r==0?'늘 1인 칸은 그대로 1입니다.':`옛 식의 “${full(src)}” 칸을 베껴 왔습니다.`)};
+ draw(ax.findIndex(([p,f],k)=>k&&!p.length&&f!='+'))});
+// 피타고라스
+const D=(x,y)=>['dot',x,y],vp=(x,y)=>['vadd',x,y],W=x=>['two',x];
+const PL=[['공식 1',D(vp('u','v'),vp('u','v')),P(P(D('u','u'),W(D('u','v'))),D('v','v')),[],'|x+y|² = (|x|² + 2(x·y)) + |y|²'],['조건',D(a,b),O,[1,2,1],'a·b = 0'],['공식 2',P(P('x',W(O)),'y'),P('x','y'),[],'(x + 2×0) + y = x + y']];
+const PT=[D(vp(a,b),vp(a,b)),P(P(D(a,a),W(D(a,b))),D(b,b)),P(P(D(a,a),W(O)),D(b,b)),P(D(a,a),D(b,b))],FM=['|a+b|²','(|a|² + 2(a·b)) + |b|²','(|a|² + 2×0) + |b|²','|a|² + |b|²'];
+const PA=axes(PT),PM=PL.map(([,l,r,at])=>matrix(PA,l,r,at));let cut=false,at=0;
+function pyth(){const seq=cut?[0,1,3]:[0,1,2,3],pl=cut?[0,2]:[0,1,2],names=['시작',...pl.map(i=>PL[i][0]+(i==1?' 쓰기':' 곱하기'))];if(at>=seq.length)at=seq.length-1;
+ $('steps').innerHTML=names.map((n,i)=>`<button id="ps${i}" aria-pressed="${i==at}">${n}</button>`).join('');[...$('steps').children].forEach((e,i)=>e.onclick=()=>{at=i;pyth();$('ps'+i).focus()});
+ let x=toVec(PA,PT[0]),prev=PT[0];for(let i=0;i<at;i++){x=mul(PM[pl[i]],x)}
+ if(at)prev=PT[seq[at-1]];const same=x.every((v,i)=>v==toVec(PA,PT[3])[i]);
+ const o={gap:54,r:19,dy:60,label:false,name:FM[seq[at]]};let say=`이 식을 숫자로 적으면 ${PA.length}칸 가운데 ${x.reduce((p,q)=>p+q)}칸이 1입니다(늘 1인 칸 포함). 다음 단계를 눌러 보세요.`;
+ if(at){const[n,l,,w,txt]=PL[pl[at-1]],f=fit(l,prev,w),ok=f.need.length==f.got.length;
+  say=`쓴 것: ${txt}<br>검사: 필요한 기호 ${f.need.length}개 중 ${ok?`<b>${f.got.length}개, 통과</b>`:`<span class="no">${f.got.length}개, 실패</span>`}<br>`+(same?(cut?'<span class="no">숫자는 목표와 똑같이 나왔습니다. 하지만 틀린 증명입니다.</span> 공식 2는 그 자리가 정말 2×0일 때만 쓸 수 있는데, 지금은 2(a·b)입니다. 곱셈은 이것을 모르고, 검사만 알아챕니다.':'곱한 결과가 목표 |a|² + |b|²와 <b>모든 칸에서 같습니다.</b> 증명 끝입니다.'):'행렬을 곱하니 위의 식이 되었습니다.')}
+ tree($('pTree'),PT[seq[at]],o);$('pForm').textContent=FM[seq[at]];$('pSay').innerHTML=say}
+$('drop').onclick=()=>{cut=!cut;$('drop').setAttribute('aria-pressed',cut);at=cut?2:0;pyth()};pyth();
+// 어려운 문제
+const TEN=[
+['x = (((x ◇ y) ◇ z) ◇ y) ◇ x','x = (((x ◇ y) ◇ x) ◇ z) ◇ x','규칙에서 y와 z의 자리를 조금 바꾼 다른 규칙도 성립한다는 문제입니다. 다섯 개 중 E도 가장 오래 걸렸습니다(1.3초).'],
+['x ◇ (y ◇ x) = (z ◇ y) ◇ y','x ◇ (y ◇ x) = (z ◇ w) ◇ w','오른쪽의 y를 아무 상관없는 w로 바꿔도 값이 같다는 문제입니다.'],
+['x ◇ (y ◇ x) = (z ◇ x) ◇ z','x ◇ (y ◇ x) = (z ◇ w) ◇ z','오른쪽 가운데의 x를 아무 w로 바꿔도 값이 같다는 문제입니다.'],
+['x = (y ◇ z) ◇ (z ◇ (x ◇ x))','(x ◇ y) ◇ z = (w ◇ y) ◇ z','세 개를 이어 계산할 때 맨 앞 글자는 무엇이든 상관없다는 문제입니다.'],
+['x = y ◇ ((z ◇ y) ◇ (x ◇ x))','(x ◇ y) ◇ z = (w ◇ y) ◇ z','바로 위와 목표는 같고 출발하는 규칙이 다릅니다.'],
+['x = (y ◇ z) ◇ (x ◇ (z ◇ x))','x = y ◇ ((z ◇ y) ◇ (x ◇ x))','푼 것 중 증명이 가장 깁니다. 목표가 바로 위 문제의 규칙입니다.',58,19],
+['x = ((x ◇ (x ◇ y)) ◇ z) ◇ z','x = ((x ◇ y) ◇ (x ◇ x)) ◇ y','z를 두 번 계산하면 x로 돌아온다는 규칙에서, 괄호 모양이 다른 규칙을 끌어냅니다.',45,16],
+['x = x ◇ ((y ◇ (x ◇ z)) ◇ z)','x = x ◇ (y ◇ (y ◇ (z ◇ x)))','x에 이런 꼴을 계산해도 x가 그대로라는 규칙에서, 다른 꼴도 그렇다는 것을 끌어냅니다.',36,14],
+['a · d = c · b','a ÷ b = c ÷ d','학교에서 배우는 “대각선으로 곱해서 같으면 두 분수가 같다”입니다. 사람에게는 쉽지만, 나눗셈과 역수의 기본 규칙만 가지고 시작하면 깁니다.',35,13],
+['x = x ◇ ((y ◇ (x ◇ z)) ◇ z)','x = x ◇ ((y ◇ (y ◇ z)) ◇ z)','여덟 번째와 같은 규칙에서 출발해, 안쪽의 x를 y로 바꿔도 된다는 것을 보입니다.',33,13]];
+$('ten').innerHTML=TEN.map(([g,t,m,n,k],i)=>`<li class="${n?'':'open'}"><div class="n">${i+1}</div><div><div class="law"><i>규칙</i><span>${g}</span></div><div class="law"><i>목표</i><b><span>${t}</span></b></div><p style="margin:6px 0 0">${m}</p>${n?`<div class="bar" style="width:${n/58*100}%"></div><p class="small">${n}단계, 중간 정리 ${k}개</p>`:'<p class="no" style="margin:4px 0 0">못 풂</p>'}</div></li>`).join('');
+window.__x={axes,matrix,toVec,PT,PA,PM,MX,L,EX};
+}</script></body></html>
