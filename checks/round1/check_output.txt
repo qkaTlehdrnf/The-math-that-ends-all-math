@@ -1,0 +1,140 @@
+ok    Round1Rules.lean: Lean exit 0, no warning
+ok    Round1Rules.lean: no sorry, native_decide or other suspicious word []
+ok    Round1Rules.lean: declares exactly 11 symbols and 7 axioms
+ok    Round1Rules.lean: axiom D1 is the one in inner.py
+ok    Round1Rules.lean: axiom D2 is the one in inner.py
+ok    Round1Rules.lean: axiom D3 is the one in inner.py
+ok    Round1Rules.lean: axiom S1 is the one in inner.py
+ok    Round1Rules.lean: axiom S2 is the one in inner.py
+ok    Round1Rules.lean: axiom S3 is the one in inner.py
+ok    Round1Rules.lean: axiom S4 is the one in inner.py
+ok    Round1Rules.lean: 11 theorems use only declared axioms
+ok    Round1Proofs.lean: Lean exit 0, no warning
+ok    Round1Proofs.lean: no sorry, native_decide or other suspicious word []
+ok    Round1Proofs.lean: declares exactly 11 symbols and 7 axioms
+ok    Round1Proofs.lean: axiom D1 is the one in inner.py
+ok    Round1Proofs.lean: axiom D2 is the one in inner.py
+ok    Round1Proofs.lean: axiom D3 is the one in inner.py
+ok    Round1Proofs.lean: axiom S1 is the one in inner.py
+ok    Round1Proofs.lean: axiom S2 is the one in inner.py
+ok    Round1Proofs.lean: axiom S3 is the one in inner.py
+ok    Round1Proofs.lean: axiom S4 is the one in inner.py
+ok    Round1Proofs.lean: 14 theorems use only declared axioms
+      NEG_ZERO: S2 S3 S4
+      CANCEL: S1 S2 S3 S4
+      SQ_ADD: D1 D2 S1 S2
+      SQ_SUB: D1 D2 D3 S1 S2 S3 S4
+      SUM_DIFF: D1 D2 D3 S1 S3 S4
+      TWICE_DOT: D1 D2 S1 S2 S3 S4
+      R1_T03: D1 D2 D3 S4
+      R1_T06: D1 D2 D3 S1 S2 S3 S4
+      R1_T11: D1 D2 D3 S1 S2 S3 S4
+ok    the proof file contains Round1Rules.lean unchanged
+ok    NEG_ZERO: the Lean statement is the one in rules/round1.py
+ok    CANCEL: the Lean statement is the one in rules/round1.py
+ok    SQ_ADD: the Lean statement is the one in rules/round1.py
+ok    SQ_SUB: the Lean statement is the one in rules/round1.py
+ok    SUM_DIFF: the Lean statement is the one in rules/round1.py
+ok    TWICE_DOT: the Lean statement is the one in rules/round1.py
+ok    NEG_ZERO: same as the formula in rules/round1.md: −0 = 0
+ok    CANCEL: same as the formula in rules/round1.md: x + (y + (−x)) = y
+ok    SQ_ADD: same as the formula in rules/round1.md: \|u+v\|² = (\|u\|² + \|v\|²) + (u·v + u·v)
+ok    SQ_SUB: same as the formula in rules/round1.md: \|u−v\|² = (\|u\|² + \|v\|²) + (−(u·v + u·v))
+ok    SUM_DIFF: same as the formula in rules/round1.md: (u+v)·(u−v) = \|u\|² + (−\|v\|²)
+ok    TWICE_DOT: same as the formula in rules/round1.md: u·v + u·v = \|u+v\|² + (−(\|u\|² + \|v\|²))
+ok    6 formulas in rules/round1.md
+ok    R1-T01: `symbols` and the JSON terms agree
+ok    R1-T02: `symbols` and the JSON terms agree
+ok    R1-T03: `symbols` and the JSON terms agree
+ok    R1-T04: `symbols` and the JSON terms agree
+ok    R1-T05: `symbols` and the JSON terms agree
+ok    R1-T06: `symbols` and the JSON terms agree
+ok    R1-T07: `symbols` and the JSON terms agree
+ok    R1-T08: `symbols` and the JSON terms agree
+ok    R1-T09: `symbols` and the JSON terms agree
+ok    R1-T10: `symbols` and the JSON terms agree
+ok    R1-T11: `symbols` and the JSON terms agree
+ok    R1-T12: `symbols` and the JSON terms agree
+ok    R1-T13: `symbols` and the JSON terms agree
+ok    R1-T14: `symbols` and the JSON terms agree
+ok    R1-T15: `symbols` and the JSON terms agree
+ok    R1-T16: `symbols` and the JSON terms agree
+ok    R1-T17: `symbols` and the JSON terms agree
+ok    R1-T18: `symbols` and the JSON terms agree
+ok    R1-T19: `symbols` and the JSON terms agree
+ok    R1-T20: `symbols` and the JSON terms agree
+ok    test.md shows the same 20 formulas
+ok    R1_T03: the Lean statement is the one in test.json
+ok    R1_T06: the Lean statement is the one in test.json
+ok    R1_T11: the Lean statement is the one in test.json
+ok    results.json claims exactly the Lean theorems: ['R1_T03', 'R1_T06', 'R1_T11']
+ok    results.json has the same 20 cases and true/false marks
+ok    no case marked false is claimed
+      hinted derivations: ['NEG_ADD']; rest on them: ['SQ_SUB', 'R1_T06']
+ok    rejected: R1_T03 without H1 | false, e.g. for ((0, 0, 1), (0, 0, -1), (0, 0, 1))
+ok    rejected: R1_T03, right side replaced by |a|² | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    rejected: R1_T06, right side + right side | false, e.g. for ((0, 0, 1), (0, 0, -1), (0, 0, 1))
+ok    rejected: R1_T06, right side negated | false, e.g. for ((0, 0, 1), (0, 0, -1), (0, 0, 1))
+ok    rejected: R1_T06, right side replaced by |a|² | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    rejected: R1_T11 without H1 | false, e.g. for ((0, 0, 1), (0, 1, 1), (0, 1, 1))
+ok    rejected: R1_T11 without H2 | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 0, -1))
+ok    rejected: R1_T11, right side + right side | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 1, 1))
+ok    rejected: R1_T11, right side negated | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 1, 1))
+ok    rejected: R1_T11, right side replaced by |a|² | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    rejected: NEG_ZERO, right side changed | false, e.g. for ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    rejected: CANCEL, right side changed | false, e.g. for (1, 1)
+ok    rejected: SQ_ADD, right side changed | false, e.g. for ((0, 0, 1), (0, 0, 1))
+ok    rejected: SQ_SUB, right side changed | false, e.g. for ((0, 0, 1), (0, 0, -1))
+ok    rejected: SUM_DIFF, right side changed | false, e.g. for ((0, 0, 1), (0, 1, 1))
+ok    rejected: TWICE_DOT, right side changed | false, e.g. for ((0, 0, 1), (0, 0, 1))
+ok    rejected: R1_T03, proof uses D3 instead of D2 | proof change
+ok    rejected: R1_T03, proof uses S3 instead of S4 | proof change
+ok    rejected: R1_T06, proof uses S1 instead of S2 | proof change
+ok    rejected: R1_T06, proof uses D3 instead of D2 | proof change
+ok    rejected: R1_T06, proof uses SQ_ADD instead of SQ_SUB | proof change
+ok    rejected: R1_T06, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: R1_T11, proof uses D3 instead of D2 | proof change
+ok    rejected: R1_T11, proof uses SQ_SUB instead of SUM_DIFF | proof change
+ok    rejected: R1_T11, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: NEG_ZERO, proof uses S1 instead of S2 | proof change
+ok    rejected: NEG_ZERO, proof uses S3 instead of S4 | proof change
+ok    rejected: NEG_ZERO, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: CANCEL, proof uses S1 instead of S2 | proof change
+ok    rejected: CANCEL, proof uses S3 instead of S4 | proof change
+ok    rejected: CANCEL, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: SQ_ADD, proof uses S1 instead of S2 | proof change
+ok    rejected: SQ_ADD, proof uses D3 instead of D2 | proof change
+ok    rejected: SQ_ADD, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: SQ_SUB, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: SUM_DIFF, proof uses D3 instead of D2 | proof change
+ok    rejected: SUM_DIFF, proof uses S3 instead of S4 | proof change
+ok    rejected: SUM_DIFF, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    rejected: TWICE_DOT, proof uses no Eq.symm instead of Eq.symm  | proof change
+ok    R1_T02_false: counterexample a,b,p = ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    R1_T05_false: counterexample a,b,p = ((0, 0, 1), (0, 0, -1), (0, 0, 1))
+ok    R1_T09_false: counterexample a,b,p = ((0, 0, 1), (0, 0, 1), (0, 0, 1))
+ok    R1_T12_false: counterexample a,b,p = ((0, 0, 1), (0, 1, 0), (0, 0, 1))
+ok    R1_T03_without_H1: counterexample a,b,p = ((0, 0, 1), (0, 0, -1), (0, 0, 1))
+ok    R1_T11_without_H1: counterexample a,b,p = ((0, 0, 1), (0, 1, 1), (0, 1, 1))
+ok    R1_T11_without_H2: counterexample a,b,p = ((0, 0, 1), (0, 0, 1), (0, 0, -1))
+'general' does not depend on any axioms
+'Model.cases' depends on axioms: [propext, Quot.sound]
+/tmp/tmpk2tlt8dm/T.lean:89:31: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Model.R1_T02_false' does not depend on any axioms
+/tmp/tmpk2tlt8dm/T.lean:92:31: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Model.R1_T05_false' does not depend on any axioms
+/tmp/tmpk2tlt8dm/T.lean:95:31: warning: unused variable `p`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Model.R1_T09_false' does not depend on any axioms
+'Model.R1_T12_false' does not depend on any axioms
+'Model.R1_T03_without_H1' does not depend on any axioms
+'Model.R1_T11_without_H1' does not depend on any axioms
+'Model.R1_T11_without_H2' does not depend on any axioms
+
+ok    Model.lean accepted; only Lean's own standard axioms at most
+0 problems
