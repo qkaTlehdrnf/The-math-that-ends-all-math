@@ -1,0 +1,30 @@
+# 나비에–스토크스 방정식(u, v, w는 흐름의 속도, p는 압력, n은 끈적임) | ns
+푸아죄유 흐름(판 사이) | n*lap2(c/(2*n)*(y^2-a^2)) = Dx(c*x)
+푸아죄유 흐름(둥근 관) | n*lap2(c/(4*n)*(x^2+y^2-a^2)) = Dz(c*z)
+푸아죄유 흐름의 유량(판 사이) | Iy(k*(y-c)*(d-y)) = k*(d-c)^3/6
+스토크스의 진동하는 판 문제 | Dt(exp(-k*y)*cos(2*n*k^2*t-k*y)) = n*Dy(Dy(exp(-k*y)*cos(2*n*k^2*t-k*y)))
+전단 흐름의 점성 감쇠 | Dt(exp(-n*k^2*t)*sin(k*y)) = n*Dy(Dy(exp(-n*k^2*t)*sin(k*y)))
+테일러–그린 소용돌이(x 방향 식) | Dt(u)+u*Dx(u)+v*Dy(u) = -Dx(p)+n*lap2(u) | u = cos(x)*sin(y)*exp(-2*n*t); v = -sin(x)*cos(y)*exp(-2*n*t); p = -(cos(2*x)+cos(2*y))/4*exp(-4*n*t)
+테일러–그린 소용돌이(y 방향 식) | Dt(v)+u*Dx(v)+v*Dy(v) = -Dy(p)+n*lap2(v) | u = cos(x)*sin(y)*exp(-2*n*t); v = -sin(x)*cos(y)*exp(-2*n*t); p = -(cos(2*x)+cos(2*y))/4*exp(-4*n*t)
+테일러–그린 소용돌이는 부피를 보존한다 | Dx(u)+Dy(v) = 0 | u = cos(x)*sin(y)*exp(-2*n*t); v = -sin(x)*cos(y)*exp(-2*n*t)
+ABC 흐름은 소용돌이 벡터와 나란하다(벨트라미 흐름) | curl(U) = U | u = a*sin(z)+c*cos(y); v = b*sin(x)+a*cos(z); w = c*sin(y)+b*cos(x)
+ABC 흐름은 3차원 나비에–스토크스 방정식의 풀이 | Dt(U)+along(U,U) = -grad(-sq(U)/2)+n*lap(U) | u = (a*sin(z)+c*cos(y))*exp(-n*t); v = (b*sin(x)+a*cos(z))*exp(-n*t); w = (c*sin(y)+b*cos(x))*exp(-n*t)
+평행 흐름에서 대류 항은 사라진다 | along(U,U) = vec(0,0,0) | v = 0; w = 0; Dx(u) = 0
+부피가 보존되는 흐름의 대류 항의 발산 꼴 | u*Dx(f)+v*Dy(f)+w*Dz(f) = Dx(u*f)+Dy(v*f)+Dz(w*f) | Dz(w) = -Dx(u)-Dy(v)
+베르누이 정리(정상 흐름, 끈적임 없음) | dot(U,grad(sq(U)/2+p)) = 0 | along(U,U) = -grad(p)
+나비에–스토크스 방정식의 회전 꼴 | Dt(U)+cross(curl(U),U) = -grad(p+sq(U)/2)+n*lap(U) | Dt(U) = -along(U,U)-grad(p)+n*lap(U); Dz(w) = -Dx(u)-Dy(v)
+압력의 푸아송 방정식(2차원) | lap2(p) = 2*(Dx(u)*Dy(v)-Dx(v)*Dy(u)) | Dt(u) = -u*Dx(u)-v*Dy(u)-Dx(p)+n*lap2(u); Dt(v) = -u*Dx(v)-v*Dy(v)-Dy(p)+n*lap2(v); Dy(v) = -Dx(u)
+압력의 푸아송 방정식(3차원) | lap(p) = -(Dx(u)^2+Dy(v)^2+Dz(w)^2+2*Dx(v)*Dy(u)+2*Dx(w)*Dz(u)+2*Dy(w)*Dz(v)) | Dt(U) = -along(U,U)-grad(p)+n*lap(U); Dz(w) = -Dx(u)-Dy(v)
+2차원 소용돌이 방정식 | Dt(Dx(v)-Dy(u))+u*Dx(Dx(v)-Dy(u))+v*Dy(Dx(v)-Dy(u)) = n*lap2(Dx(v)-Dy(u)) | Dt(u) = -u*Dx(u)-v*Dy(u)-Dx(p)+n*lap2(u); Dt(v) = -u*Dx(v)-v*Dy(v)-Dy(p)+n*lap2(v); Dy(v) = -Dx(u)
+3차원 소용돌이 방정식 | Dt(curl(U))+along(U,curl(U)) = along(curl(U),U)+n*lap(curl(U)) | Dt(U) = -along(U,U)-grad(p)+n*lap(U); Dz(w) = -Dx(u)-Dy(v)
+흐름 함수로 쓴 2차원 소용돌이 | Dx(v)-Dy(u) = -lap2(f) | u = Dy(f); v = -Dx(f)
+에너지의 국소 균형식(3차원) | Dt(sq(U)/2)+div((sq(U)/2+p)*U) = n*lap(sq(U)/2)-n*(sq(grad(u))+sq(grad(v))+sq(grad(w))) | Dt(U) = -along(U,U)-grad(p)+n*lap(U); Dz(w) = -Dx(u)-Dy(v)
+엔스트로피의 국소 균형식(2차원) | Dt(g^2/2)+u*Dx(g^2/2)+v*Dy(g^2/2) = n*lap2(g^2/2)-n*(Dx(g)^2+Dy(g)^2) | Dt(g) = -u*Dx(g)-v*Dy(g)+n*lap2(g); Dy(v) = -Dx(u)
+벽 안에서 대류 항은 에너지를 바꾸지 않는다(2차원) | rect(u*(u*Dx(u)+v*Dy(u))+v*(u*Dx(v)+v*Dy(v))) = 0 | Dy(v) = -Dx(u); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0
+벽 안에서 압력은 일을 하지 않는다(3차원) | box(dot(U,grad(p))) = 0 | Dz(w) = -Dx(u)-Dy(v); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0; X0(w) = 0; X1(w) = 0; Y0(w) = 0; Y1(w) = 0; Z0(u) = 0; Z1(u) = 0; Z0(v) = 0; Z1(v) = 0; Z0(w) = 0; Z1(w) = 0
+벽 안에서 끈적임은 에너지를 줄인다(3차원) | box(dot(U,lap(U))) = -box(sq(grad(u))+sq(grad(v))+sq(grad(w))) | X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0; X0(w) = 0; X1(w) = 0; Y0(w) = 0; Y1(w) = 0; Z0(u) = 0; Z1(u) = 0; Z0(v) = 0; Z1(v) = 0; Z0(w) = 0; Z1(w) = 0
+벽 안에서 대류 항은 에너지를 바꾸지 않는다(3차원) | box(dot(U,along(U,U))) = 0 | Dz(w) = -Dx(u)-Dy(v); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0; X0(w) = 0; X1(w) = 0; Y0(w) = 0; Y1(w) = 0; Z0(u) = 0; Z1(u) = 0; Z0(v) = 0; Z1(v) = 0; Z0(w) = 0; Z1(w) = 0
+두 풀이의 차이에 대한 대류 항의 소거(유일성 증명의 핵심) | rect(f*(u*Dx(f)+v*Dy(f))+g*(u*Dx(g)+v*Dy(g))) = 0 | Dy(v) = -Dx(u); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0
+소용돌이 벡터의 크기와 속도 기울기의 적분은 같다(2차원) | rect((Dx(v)-Dy(u))^2) = rect(Dx(u)^2+Dy(u)^2+Dx(v)^2+Dy(v)^2) | Dy(v) = -Dx(u); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0
+2차원 나비에–스토크스 방정식의 에너지 등식 | Dt(rect(u^2/2+v^2/2)) = -n*rect(Dx(u)^2+Dy(u)^2+Dx(v)^2+Dy(v)^2) | Dt(u) = -u*Dx(u)-v*Dy(u)-Dx(p)+n*lap2(u); Dt(v) = -u*Dx(v)-v*Dy(v)-Dy(p)+n*lap2(v); Dy(v) = -Dx(u); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0
+3차원 나비에–스토크스 방정식의 에너지 등식 | Dt(box(sq(U)/2)) = -n*box(sq(grad(u))+sq(grad(v))+sq(grad(w))) | Dt(U) = -along(U,U)-grad(p)+n*lap(U); Dz(w) = -Dx(u)-Dy(v); X0(u) = 0; X1(u) = 0; Y0(u) = 0; Y1(u) = 0; X0(v) = 0; X1(v) = 0; Y0(v) = 0; Y1(v) = 0; X0(w) = 0; X1(w) = 0; Y0(w) = 0; Y1(w) = 0; Z0(u) = 0; Z1(u) = 0; Z0(v) = 0; Z1(v) = 0; Z0(w) = 0; Z1(w) = 0

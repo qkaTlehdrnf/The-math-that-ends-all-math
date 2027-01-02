@@ -1,0 +1,80 @@
+# 정적분(a부터 b까지, Int로 표시) | calc
+미적분학의 기본정리 | Int(D(f)) = at1(f)-at0(f)
+상수의 적분 | Int(c) = c*(b-a)
+x의 적분 | Int(x) = (b^2-a^2)/2
+x²의 적분 | Int(x^2) = (b^3-a^3)/3
+x³의 적분 | Int(x^3) = (b^4-a^4)/4
+거듭제곱의 적분 | Int(x^n) = (b^(n+1)-a^(n+1))/(n+1)
+1/x의 적분 | Int(1/x) = log(b)-log(a)
+1/x²의 적분 | Int(1/x^2) = 1/a-1/b
+제곱근의 적분 | Int(sqrt(x)) = 2*(b*sqrt(b)-a*sqrt(a))/3
+제곱근 역수의 적분 | Int(1/sqrt(x)) = 2*(sqrt(b)-sqrt(a))
+다항식의 적분 | Int(p*x^2+q*x+r) = p*(b^3-a^3)/3+q*(b^2-a^2)/2+r*(b-a)
+사인의 적분 | Int(sin(x)) = cos(a)-cos(b)
+코사인의 적분 | Int(cos(x)) = sin(b)-sin(a)
+지수함수의 적분 | Int(exp(x)) = exp(b)-exp(a)
+지수 kx의 적분 | Int(exp(k*x)) = (exp(k*b)-exp(k*a))/k
+사인 kx의 적분 | Int(sin(k*x)) = (cos(k*a)-cos(k*b))/k
+코사인 kx의 적분 | Int(cos(k*x)) = (sin(k*b)-sin(k*a))/k
+로그의 적분 | Int(log(x)) = b*log(b)-b-(a*log(a)-a)
+x 사인 x의 적분 | Int(x*sin(x)) = sin(b)-b*cos(b)-(sin(a)-a*cos(a))
+x 코사인 x의 적분 | Int(x*cos(x)) = b*sin(b)+cos(b)-(a*sin(a)+cos(a))
+x 지수함수의 적분 | Int(x*exp(x)) = (b-1)*exp(b)-(a-1)*exp(a)
+x² 지수함수의 적분 | Int(x^2*exp(x)) = (b^2-2*b+2)*exp(b)-(a^2-2*a+2)*exp(a)
+x 로그 x의 적분 | Int(x*log(x)) = b^2*log(b)/2-b^2/4-(a^2*log(a)/2-a^2/4)
+사인 제곱의 적분 | Int(sin(x)^2) = (b-sin(b)*cos(b)-(a-sin(a)*cos(a)))/2
+코사인 제곱의 적분 | Int(cos(x)^2) = (b+sin(b)*cos(b)-(a+sin(a)*cos(a)))/2
+사인 곱하기 코사인의 적분 | Int(sin(x)*cos(x)) = (sin(b)^2-sin(a)^2)/2
+사인 세제곱의 적분 | Int(sin(x)^3) = (cos(b)^3-cos(a)^3)/3-(cos(b)-cos(a))
+코사인 세제곱의 적분 | Int(cos(x)^3) = sin(b)-sin(b)^3/3-(sin(a)-sin(a)^3/3)
+탄젠트의 적분 | Int(tan(x)) = log(cos(a))-log(cos(b))
+코탄젠트의 적분 | Int(cot(x)) = log(sin(b))-log(sin(a))
+시컨트 제곱의 적분 | Int(sec(x)^2) = tan(b)-tan(a)
+탄젠트 제곱의 적분 | Int(tan(x)^2) = tan(b)-b-(tan(a)-a)
+시컨트 곱하기 탄젠트의 적분 | Int(sec(x)*tan(x)) = sec(b)-sec(a)
+지수함수 곱하기 사인의 적분 | Int(exp(x)*sin(x)) = (exp(b)*(sin(b)-cos(b))-exp(a)*(sin(a)-cos(a)))/2
+지수함수 곱하기 코사인의 적분 | Int(exp(x)*cos(x)) = (exp(b)*(sin(b)+cos(b))-exp(a)*(sin(a)+cos(a)))/2
+x와 가우스 함수의 곱의 적분 | Int(x*exp(-x^2)) = (exp(-a^2)-exp(-b^2))/2
+로그 x 나누기 x의 적분 | Int(log(x)/x) = (log(b)^2-log(a)^2)/2
+쌍곡선 사인의 적분 | Int(sinh(x)) = cosh(b)-cosh(a)
+쌍곡선 코사인의 적분 | Int(cosh(x)) = sinh(b)-sinh(a)
+1/(x+c)의 적분 | Int(1/(x+c)) = log(b+c)-log(a+c)
+# 적분의 성질 | calc
+적분의 덧셈 | Int(f+g) = Int(f)+Int(g)
+적분의 상수배 | Int(c*f) = c*Int(f)
+부분적분 | Int(f*D(g)) = at1(f)*at1(g)-at0(f)*at0(g)-Int(D(f)*g)
+부분적분을 두 번 | Int(f*D(D(g))) = at1(f*D(g)-D(f)*g)-at0(f*D(g)-D(f)*g)+Int(D(D(f))*g)
+치환적분(제곱) | Int(f*D(f)) = (at1(f)^2-at0(f)^2)/2
+치환적분(사인) | Int(cos(f)*D(f)) = sin(at1(f))-sin(at0(f))
+치환적분(지수) | Int(exp(f)*D(f)) = exp(at1(f))-exp(at0(f))
+치환적분(로그) | Int(D(f)/f) = log(at1(f))-log(at0(f))
+치환적분(거듭제곱) | Int(f^2*D(f)) = (at1(f)^3-at0(f)^3)/3
+라그랑주 항등식(스튀름–리우빌) | Int(f*D(D(g))-g*D(D(f))) = at1(f*D(g)-g*D(f))-at0(f*D(g)-g*D(f))
+양 끝에서 0인 함수의 부분적분 | Int(f*D(g)) = -Int(D(f)*g) | at0(f) = 0; at1(f) = 0
+양 끝에서 0인 함수의 에너지 | Int(f*D(D(f))) = -Int(D(f)^2) | at0(f) = 0; at1(f) = 0
+적분의 평행이동(x에 대한 일차식) | Int(2*x-a-b) = 0
+곱의 적분(라이프니츠) | Int(D(f)*g+f*D(g)) = at1(f*g)-at0(f*g)
+사인의 직교성 | Int(sin(m*x)*sin(n*x)) = (sin((m-n)*b)/(m-n)-sin((m+n)*b)/(m+n)-(sin((m-n)*a)/(m-n)-sin((m+n)*a)/(m+n)))/2
+코사인의 직교성 | Int(cos(m*x)*cos(n*x)) = (sin((m-n)*b)/(m-n)+sin((m+n)*b)/(m+n)-(sin((m-n)*a)/(m-n)+sin((m+n)*a)/(m+n)))/2
+# 넓이·부피·평균 | calc
+삼각형의 넓이(적분으로) | Int(k*(x-a)/(b-a)) = k*(b-a)/2
+사다리꼴의 넓이(적분으로) | Int(p+(q-p)*(x-a)/(b-a)) = (p+q)/2*(b-a)
+포물선 조각의 넓이(아르키메데스) | Int((x-a)*(b-x)) = (b-a)^3/6
+심프슨 공식은 삼차식까지 정확하다 | Int(p*x^3+q*x^2+r*x+s) = (b-a)/6*((p*a^3+q*a^2+r*a+s)+4*(p*((a+b)/2)^3+q*((a+b)/2)^2+r*(a+b)/2+s)+(p*b^3+q*b^2+r*b+s))
+사다리꼴 공식은 일차식에서 정확하다 | Int(p*x+q) = (b-a)/2*((p*a+q)+(p*b+q))
+원뿔의 부피(적분으로) | Int(pi*(r*x/k)^2) = pi*r^2*k/3 | a = 0; b = k
+구의 부피(적분으로) | Int(pi*(r^2-x^2)) = 4*pi*r^3/3 | a = -r; b = r
+반구의 부피(적분으로) | Int(pi*(r^2-x^2)) = 2*pi*r^3/3 | a = 0; b = r
+구의 겉넓이를 쌓은 부피 | Int(4*pi*x^2) = 4*pi*r^3/3 | a = 0; b = r
+원의 둘레를 쌓은 넓이 | Int(2*pi*x) = pi*r^2 | a = 0; b = r
+사각뿔의 부피(적분으로) | Int((s*x/k)^2) = s^2*k/3 | a = 0; b = k
+포물면체의 부피 | Int(pi*c*x) = pi*c*k^2/2 | a = 0; b = k
+사인 한 봉우리의 넓이 | Int(sin(x)) = 2 | a = 0; b = pi
+사인 한 주기의 적분은 0 | Int(sin(x)) = 0 | a = 0; b = 2*pi
+코사인 한 주기의 적분은 0 | Int(cos(x)) = 0 | a = 0; b = 2*pi
+사인 제곱의 한 주기 적분 | Int(sin(x)^2) = pi | a = 0; b = 2*pi
+코사인 제곱의 한 주기 적분 | Int(cos(x)^2) = pi | a = 0; b = 2*pi
+사인과 코사인은 한 주기에서 직교한다 | Int(sin(x)*cos(x)) = 0 | a = 0; b = 2*pi
+홀함수 x³의 대칭 구간 적분은 0 | Int(x^3) = 0 | a = -r; b = r
+일차함수의 평균값 | Int(p*x+q)/(b-a) = p*(a+b)/2+q
+등가속도 운동의 이동 거리 | Int(p+q*x) = p*t+q*t^2/2 | a = 0; b = t
