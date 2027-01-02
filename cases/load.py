@@ -51,6 +51,11 @@ def read(path):
     return cases
 
 
+def files():
+    """Every case file, practice and test."""
+    return sorted(str(p.relative_to(HERE)) for p in HERE.glob("round*/*.json"))
+
+
 def load(path="round1/practice.json"):
     return [problem(c) for c in read(path)]
 
@@ -58,7 +63,7 @@ def load(path="round1/practice.json"):
 if __name__ == "__main__":
     sys.path.insert(0, str(HERE.parent / "experiments" / "equational"))
     from terms import show
-    for name, hyps, lhs, rhs in load(*sys.argv[1:]):
+    for name, hyps, lhs, rhs in (p for f in sys.argv[1:] or files() for p in load(f)):
         print(name)
         for n, l, r in hyps:
             print(f"    {n}: {show(l)} = {show(r)}")

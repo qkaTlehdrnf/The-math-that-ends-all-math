@@ -1,6 +1,6 @@
 """Check case truth with numbers (evidence, not proof).
 
-    python3 cases/check_numeric.py [round1/practice.json]
+    python3 cases/check_numeric.py [round1/practice.json ...]   # default: every case file
 
 true  : holds for random vectors in 3, 4 and 5 dimensions that satisfy the
         conditions; and dropping any one condition makes it fail.
@@ -13,7 +13,7 @@ import sys
 
 import numpy as np
 
-from load import problem, read
+from load import files, problem, read
 
 TRIALS, TOL = 100, 1e-8
 
@@ -80,7 +80,7 @@ def check(case, rng):
 
 if __name__ == "__main__":
     rng, bad = np.random.default_rng(0), 0
-    for case in read(*sys.argv[1:] or ["round1/practice.json"]):
+    for case in (c for f in sys.argv[1:] or files() for c in read(f)):
         ok, note = check(case, rng)
         bad += not ok
         print("ok  " if ok else "FAIL", case["id"], case["kind"], "|", note)
