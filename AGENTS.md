@@ -6,7 +6,7 @@
 
 | 에이전트 | 맡은 일 |
 | --- | --- |
-| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 실험 7(`experiments/pythagoras_vectors/`), 벤치마크(`experiments/benchmark/`), 실험 8(`experiments/known_theorems/`), 리만 기하 시험(`experiments/riemannian/`, 보류), 쉬운 설명서(`docs/easy-guide.md`) |
+| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 실험 7(`experiments/pythagoras_vectors/`), 벤치마크(`experiments/benchmark/`), 실험 8(`experiments/known_theorems/`), 실험 9(`experiments/all_statements/`, `docs/representation-conditions.md`), 리만 기하 시험(`experiments/riemannian/`, 보류), 쉬운 설명서(`docs/easy-guide.md`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -23,6 +23,7 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-02 | Claude | 실험 9: 명제를 적는 방식의 조건 14가지 정리, "모든"과 "어떤"까지 담는 정확한 벡터 방식과 시험(저장소 주인 요청) |
 | 2027-01-02 | Claude | 실험 8: 정리 목록에서 누르면 증명이 나오는 쪽 1000개(사람이 읽는 글, 컴퓨터가 읽는 벡터)와 1000개가 함께 쓰는 칸 번호표 추가(저장소 주인 요청) |
 | 2027-01-02 | Claude | 실험 8: 잘 알려진 쉬운 정리 1000개를 벡터의 합으로 증명하고 Lean으로 검사, 최고 난이도는 나비에–스토크스 에너지 등식(저장소 주인 지시). 리만 기하 시험은 보류 |
 | 2027-01-02 | Claude | 벡터·행렬 증명을 눌러 보며 배우는 HTML 자료(`docs/matrix-guide/`), 가장 어려운 10문제 정리(저장소 주인 요청) |

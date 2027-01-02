@@ -1,0 +1,124 @@
+{
+ "read back": {
+  "godel": true,
+  "new_tree": true,
+  "new_vector": true,
+  "statements": 77
+ },
+ "same: names of bound variables": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: order of and": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: not not": {
+  "godel": false,
+  "tree": true,
+  "new": true
+ },
+ "same: if, turned around": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: x + y and y + x": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: not all, some not": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: order of and, inside all": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same: x + y and y + x, inside all": {
+  "godel": false,
+  "tree": false,
+  "new": true
+ },
+ "same meaning, but needs a proof (order of 'all x y')": {
+  "new": false
+ },
+ "different statements stay different": {
+  "new": true
+ },
+ "substitution": {
+  "text_replace": "ey y. y != y  (wrong: now about one thing)",
+  "new": "(ex x. ~(y = x))"
+ },
+ "calculation": {
+  "and_": true,
+  "not_": true,
+  "or_": true
+ },
+ "new symbols": {
+  "old_vectors_unchanged": true
+ },
+ "size": {
+  "godel_digits": 3537,
+  "symbols": 75,
+  "tree_ones": 49,
+  "new_atoms": 2,
+  "largest_statement": 8,
+  "or_chain": {
+   "2": 3,
+   "5": 31,
+   "10": 1023
+  },
+  "and_chain": {
+   "2": 1,
+   "5": 1,
+   "10": 1
+  }
+ },
+ "size without quantifiers": {
+  "kept_as_one_axis": 8,
+  "longest_name_when_all_removed": 3233,
+  "longest_text": 113
+ },
+ "combined: 합의 미분은 미분의 합": {
+  "ok": true,
+  "vectors": [
+   55,
+   79,
+   91
+  ],
+  "left": [
+   "f의 미분",
+   "g의 미분",
+   "abs+",
+   "abs-",
+   "abs="
+  ],
+  "spoiled": false
+ },
+ "combined: 수열의 극한: 합의 극한은 극한의 합": {
+  "ok": true,
+  "vectors": [
+   49,
+   73,
+   81
+  ],
+  "left": [
+   "1",
+   "2",
+   "abs+",
+   "abs-",
+   "abs="
+  ],
+  "spoiled": false
+ },
+ "spoiled proofs": {
+  "tried": 234,
+  "refused": 234
+ }
+}
