@@ -1,0 +1,5942 @@
+[
+{
+"name": "eq_one_iff_eq_one_of_mul_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "MulOneClass",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+],
+[
+[
+"a"
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"1"
+]
+]
+},
+{
+"name": "eq_one_iff_eq_one_of_mul_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "MulOneClass",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+],
+[
+[
+"b"
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"1"
+]
+]
+},
+{
+"name": "mul_left_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "mul_right_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_mul_mul_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+]
+},
+{
+"name": "mul_mul_mul_comm'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+],
+[
+"d"
+]
+]
+]
+},
+{
+"name": "mul_rotate",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "mul_rotate'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommSemigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"*",
+[
+"c"
+],
+[
+"a"
+]
+]
+]
+]
+},
+{
+"name": "inv_unique",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommMonoid",
+"hyps": [
+[
+[
+"*",
+[
+"x"
+],
+[
+"y"
+]
+],
+[
+"1"
+]
+],
+[
+[
+"*",
+[
+"x"
+],
+[
+"z"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"y"
+],
+[
+"z"
+]
+]
+},
+{
+"name": "inv_inj (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "InvolutiveInv",
+"hyps": [
+[
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"b"
+]
+]
+},
+{
+"name": "inv_inj (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "InvolutiveInv",
+"hyps": [
+[
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "inv_eq_iff_eq_inv (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "InvolutiveInv",
+"hyps": [
+[
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "inv_eq_iff_eq_inv (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "InvolutiveInv",
+"hyps": [
+[
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_one_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"x"
+],
+[
+"/",
+[
+"1"
+],
+[
+"y"
+]
+]
+],
+[
+"/",
+[
+"x"
+],
+[
+"y"
+]
+]
+]
+},
+{
+"name": "mul_div_assoc'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_mul_one_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"1"
+],
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "div_one",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivInvOneMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"1"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "one_div_mul_one_div_rev",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"1"
+],
+[
+"a"
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+]
+},
+{
+"name": "inv_div_left",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+]
+},
+{
+"name": "inv_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "one_div_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"1"
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "one_div_one_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"1"
+],
+[
+"/",
+[
+"1"
+],
+[
+"a"
+]
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "div_div_eq_mul_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_inv_eq_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_mul_eq_div_div_swap",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_inv",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "inv_div'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "div_eq_inv_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "inv_div_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "inv_mul'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "inv_div_inv",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "inv_inv_div_inv",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"/",
+[
+"i",
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "one_div_mul_one_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"1"
+],
+[
+"a"
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "div_right_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "div_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "mul_div_left_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "mul_div_right_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_mul_eq_div_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_mul_eq_mul_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "one_div_mul_eq_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"1"
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "mul_comm_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "div_mul_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "div_mul_eq_div_mul_one_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "div_div_div_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "div_div_div_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+]
+},
+{
+"name": "div_mul_div_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+]
+},
+{
+"name": "mul_div_mul_comm",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "DivisionCommMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+]
+},
+{
+"name": "div_eq_inv_self (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"1"
+]
+]
+},
+{
+"name": "div_eq_inv_self (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "eq_mul_inv_of_mul_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "eq_inv_mul_of_mul_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_of_eq_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_inv_eq_of_eq_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "eq_mul_of_mul_inv_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"c"
+]
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "eq_mul_of_inv_mul_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_eq_of_eq_inv_mul",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_eq_of_eq_mul_inv",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_eq_inv (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_eq_one_iff_eq_inv (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_inv_eq (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_inv_eq (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_eq_inv' (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+},
+{
+"name": "mul_eq_one_iff_eq_inv' (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_inv_eq' (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "mul_eq_one_iff_inv_eq' (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "eq_inv_iff_mul_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "eq_inv_iff_mul_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "inv_eq_iff_mul_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "inv_eq_iff_mul_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "eq_mul_inv_iff_mul_eq (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"c"
+]
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "eq_mul_inv_iff_mul_eq (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "eq_inv_mul_iff_mul_eq (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "eq_inv_mul_iff_mul_eq (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_iff_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_iff_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_inv_eq_iff_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_inv_eq_iff_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_inv_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "inv_mul_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"b"
+]
+]
+},
+{
+"name": "inv_mul_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "conj_eq_one_iff (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"1"
+]
+]
+},
+{
+"name": "conj_eq_one_iff (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "div_mul_cancel_right",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_div_mul_right_eq_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "eq_div_of_mul_eq'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_of_eq_mul''",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "eq_mul_of_div_eq",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_eq_of_eq_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "div_right_inj (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"c"
+]
+]
+},
+{
+"name": "div_right_inj (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_left_inj (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"a"
+]
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"c"
+]
+]
+},
+{
+"name": "div_left_inj (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "div_mul_div_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_mul_inv_mul_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_inv_mul_mul_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_div_div_cancel_right",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_eq_one (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_eq_one (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "div_eq_self (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"1"
+]
+]
+},
+{
+"name": "div_eq_self (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"b"
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "eq_div_iff_mul_eq' (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "eq_div_iff_mul_eq' (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_iff_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_eq_iff_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "eq_iff_eq_of_div_eq_div (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"c"
+],
+[
+"d"
+]
+]
+},
+{
+"name": "eq_iff_eq_of_div_eq_div (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+[
+[
+"c"
+],
+[
+"d"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_eq_of_eq_mul'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_div_mul_left_eq_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"c"
+],
+[
+"a"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "eq_div_of_mul_eq''",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"c"
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "eq_mul_of_div_eq'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "mul_eq_of_eq_div'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"b"
+],
+[
+"/",
+[
+"c"
+],
+[
+"a"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "div_div_self'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_eq_div_mul_div",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "div_div_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_div_cancel_left",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "eq_div_iff_mul_eq'' (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"c"
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "eq_div_iff_mul_eq'' (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"c"
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_iff_eq_mul' (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_iff_eq_mul' (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "div_eq_iff_comm (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_eq_iff_comm (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"b"
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_div_cancel_left",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_div_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "div_mul_cancel_left",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_mul_inv_cancel'_right",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_mul_div_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_mul_mul_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_mul_div_cancel'",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"a"
+]
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_div_div_cancel",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_div_div_cancel_left",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"/",
+[
+"c"
+],
+[
+"a"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"b"
+]
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"a"
+]
+]
+]
+},
+{
+"name": "div_eq_div_iff_mul_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "div_eq_div_iff_mul_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+]
+},
+{
+"name": "mul_inv_eq_mul_inv_iff_mul_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"i",
+[
+"d"
+]
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "mul_inv_eq_mul_inv_iff_mul_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"i",
+[
+"d"
+]
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_inv_mul_iff_mul_eq_mul (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"*",
+[
+"i",
+[
+"d"
+]
+],
+[
+"c"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+},
+{
+"name": "inv_mul_eq_inv_mul_iff_mul_eq_mul (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"d"
+]
+],
+[
+"*",
+[
+"c"
+],
+[
+"b"
+]
+]
+]
+],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"*",
+[
+"i",
+[
+"d"
+]
+],
+[
+"c"
+]
+]
+]
+},
+{
+"name": "div_eq_div_iff_div_eq_div (→)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+},
+{
+"name": "div_eq_div_iff_div_eq_div (←)",
+"file": "Mathlib/Algebra/Group/Basic.lean",
+"cls": "CommGroup",
+"hyps": [
+[
+[
+"/",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"/",
+[
+"b"
+],
+[
+"d"
+]
+]
+]
+],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"/",
+[
+"c"
+],
+[
+"d"
+]
+]
+]
+},
+{
+"name": "conj_inv",
+"file": "Mathlib/Algebra/Group/Conj.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "conj_mul",
+"file": "Mathlib/Algebra/Group/Conj.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+],
+[
+"*",
+[
+"*",
+[
+"b"
+],
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "inv_mul_cancel",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"a"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "inv_eq_of_mul",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [
+[
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_cancel",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "div_self'",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"a"
+]
+],
+[
+"1"
+]
+]
+},
+{
+"name": "inv_mul_cancel_left",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_cancel_left",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_cancel_right",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "mul_div_cancel_right",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "inv_mul_cancel_right",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "div_mul_cancel",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "Group",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "inv_mul_cancel_comm",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"b"
+]
+],
+[
+"a"
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_cancel_comm",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "inv_mul_cancel_comm_assoc",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"i",
+[
+"a"
+]
+],
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "mul_inv_cancel_comm_assoc",
+"file": "Mathlib/Algebra/Group/Defs.lean",
+"cls": "CommGroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+],
+[
+"b"
+]
+]
+},
+{
+"name": "inv_inv",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "InvolutiveInv",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"i",
+[
+"a"
+]
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "div_eq_mul_inv",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"i",
+[
+"b"
+]
+]
+]
+]
+},
+{
+"name": "inv_eq_one_div",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"x"
+]
+],
+[
+"/",
+[
+"1"
+],
+[
+"x"
+]
+]
+]
+},
+{
+"name": "mul_div_assoc",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"/",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+]
+},
+{
+"name": "one_div",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "DivInvMonoid",
+"hyps": [],
+"goal": [
+[
+"/",
+[
+"1"
+],
+[
+"a"
+]
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+},
+{
+"name": "mul_inv_rev",
+"file": "Mathlib/Algebra/Group/DivInvMonoid.lean",
+"cls": "DivisionMonoid",
+"hyps": [],
+"goal": [
+[
+"i",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+]
+],
+[
+"*",
+[
+"i",
+[
+"b"
+]
+],
+[
+"i",
+[
+"a"
+]
+]
+]
+]
+},
+{
+"name": "one_mul",
+"file": "Mathlib/Algebra/Group/Monoid.lean",
+"cls": "MulOneClass",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"1"
+],
+[
+"a"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "mul_one",
+"file": "Mathlib/Algebra/Group/Monoid.lean",
+"cls": "MulOneClass",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"a"
+],
+[
+"1"
+]
+],
+[
+"a"
+]
+]
+},
+{
+"name": "left_inv_eq_right_inv",
+"file": "Mathlib/Algebra/Group/Monoid.lean",
+"cls": "Monoid",
+"hyps": [
+[
+[
+"*",
+[
+"b"
+],
+[
+"a"
+]
+],
+[
+"1"
+]
+],
+[
+[
+"*",
+[
+"a"
+],
+[
+"c"
+]
+],
+[
+"1"
+]
+]
+],
+"goal": [
+[
+"b"
+],
+[
+"c"
+]
+]
+},
+{
+"name": "mul_assoc",
+"file": "Mathlib/Algebra/Group/Semigroup.lean",
+"cls": "Semigroup",
+"hyps": [],
+"goal": [
+[
+"*",
+[
+"*",
+[
+"a"
+],
+[
+"b"
+]
+],
+[
+"c"
+]
+],
+[
+"*",
+[
+"a"
+],
+[
+"*",
+[
+"b"
+],
+[
+"c"
+]
+]
+]
+]
+}
+]

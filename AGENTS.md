@@ -6,7 +6,7 @@
 
 | 에이전트 | 맡은 일 |
 | --- | --- |
-| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 쉬운 설명서(`docs/easy-guide.md`) |
+| Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 실험 7(`experiments/pythagoras_vectors/`), 벤치마크(`experiments/benchmark/`), 쉬운 설명서(`docs/easy-guide.md`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -23,6 +23,8 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-02 | Claude | 벤치마크: 이미 증명된 정리 1000개를 쉬운 것부터 995개 증명, 목표에서 중간 정리 자동 도출, 기존 증명기와 비교(저장소 주인 지시) |
+| 2027-01-02 | Claude | 실험 7: 피타고라스를 두 공식과 정확한 벡터·행렬로 확인(저장소 주인 질문) |
 | 2027-01-02 | Claude | 실험 6: 확산 모델이 그린 증명 밑그림으로 탐색 이끌기(저장소 주인 제안), 기초부터 푼 쉬운 설명서 작성 |
 | 2027-01-02 | Claude | 실험 5 재측정: 수와 벡터를 구분하지 않던 오류를 고치고 모든 수치를 다시 잼(결론의 방향은 유지) |
 | 2027-01-02 | Claude | 실험 5 정정: 탈레스가 느렸던 원인은 결합 값이 아니라 넓힐 쪽을 고르는 규칙(저장소 주인 질문으로 재측정) |

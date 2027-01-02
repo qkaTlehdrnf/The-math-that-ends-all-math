@@ -24,6 +24,8 @@
 - [실험 4b: 모양을 벡터로, 맞물림을 내적으로, 붙이기를 외적으로](experiments/vector_docking/README.md): 기호 계산과 100% 일치, 2,048차원으로 압축해도 판정 완벽
 - [실험 5: 유명한 작은 정리부터](experiments/famous_theorems/README.md): 피타고라스, 코사인 법칙, 탈레스를 내적 공리로 증명하고 Lean 커널 검사 통과, 그린 정리까지의 단계 계획
 - [실험 6: Stable Diffusion 방식으로 증명의 밑그림 그리기](experiments/diffusion_sketch/README.md): 학습한 중간 지점을 길잡이로 쓰면 만든 식이 접합면 탐색의 22%로 줄어듦. 단, 확산을 쓰지 않은 모델도 같은 성능
+- [실험 7: 두 공식으로 피타고라스 정리를, 벡터와 행렬로](experiments/pythagoras_vectors/README.md): 정확한 행렬을 이어 곱하면 목표가 나오지만, 매 단계 맞물림 검사가 꼭 함께 있어야 함
+- [벤치마크: 이미 증명된 정리 1000개를 쉬운 것부터](experiments/benchmark/README.md): 995개 증명(벡터·행렬, Lean 검사 통과), 목표에서 필요한 중간 정리를 자동으로 찾음. 기존 증명기 E보다는 아직 약함
 
 ## 현재 판단
 
