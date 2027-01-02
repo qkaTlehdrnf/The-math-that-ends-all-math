@@ -1,0 +1,86 @@
+# 미분 공식(f, g, h, u, v는 x의 함수) | calc
+상수의 미분 | D(c) = 0
+x의 미분 | D(x) = 1
+차의 미분 | D(f-g) = D(f)-D(g)
+상수배의 미분 | D(c*f) = c*D(f)
+곱의 미분(라이프니츠 법칙) | D(f*g) = D(f)*g+f*D(g)
+세 함수의 곱의 미분 | D(f*g*h) = D(f)*g*h+f*D(g)*h+f*g*D(h)
+몫의 미분 | D(f/g) = (D(f)*g-f*D(g))/g^2
+역수의 미분 | D(1/g) = -D(g)/g^2
+x²의 미분 | D(x^2) = 2*x
+x³의 미분 | D(x^3) = 3*x^2
+1/x의 미분 | D(1/x) = -1/x^2
+거듭제곱의 미분 | D(x^n) = n*x^(n-1)
+제곱근의 미분 | D(sqrt(x)) = 1/(2*sqrt(x))
+제곱의 미분 | D(f^2) = 2*f*D(f)
+세제곱의 미분 | D(f^3) = 3*f^2*D(f)
+함수의 거듭제곱의 미분 | D(f^n) = n*f^(n-1)*D(f)
+함수의 제곱근의 미분 | D(sqrt(f)) = D(f)/(2*sqrt(f))
+일차식의 거듭제곱의 미분 | D((a*x+b)^n) = a*n*(a*x+b)^(n-1)
+다항식의 미분 | D(a*x^3+b*x^2+c*x+k) = 3*a*x^2+2*b*x+c
+사인의 미분 | D(sin(x)) = cos(x)
+코사인의 미분 | D(cos(x)) = -sin(x)
+탄젠트의 미분 | D(tan(x)) = sec(x)^2
+코탄젠트의 미분 | D(cot(x)) = -csc(x)^2
+시컨트의 미분 | D(sec(x)) = sec(x)*tan(x)
+코시컨트의 미분 | D(csc(x)) = -csc(x)*cot(x)
+지수함수의 미분 | D(exp(x)) = exp(x)
+로그함수의 미분 | D(log(x)) = 1/x
+밑이 a인 지수함수의 미분 | D(exp(x*log(a))) = exp(x*log(a))*log(a)
+밑이 a인 로그함수의 미분 | D(log(x)/log(a)) = 1/(x*log(a))
+사인의 연쇄법칙 | D(sin(f)) = cos(f)*D(f)
+코사인의 연쇄법칙 | D(cos(f)) = -sin(f)*D(f)
+지수함수의 연쇄법칙 | D(exp(f)) = exp(f)*D(f)
+로그의 연쇄법칙(로그미분) | D(log(f)) = D(f)/f
+곱의 로그미분 | D(log(f*g)) = D(f)/f+D(g)/g
+사인 ax의 미분 | D(sin(a*x)) = a*cos(a*x)
+코사인 ax의 미분 | D(cos(a*x)) = -a*sin(a*x)
+지수 ax의 미분 | D(exp(a*x)) = a*exp(a*x)
+가우스 함수의 미분 | D(exp(-x^2)) = -2*x*exp(-x^2)
+x 사인 x의 미분 | D(x*sin(x)) = sin(x)+x*cos(x)
+x 로그 x의 미분 | D(x*log(x)-x) = log(x)
+x의 x제곱의 미분 | D(exp(x*log(x))) = exp(x*log(x))*(log(x)+1)
+사인 제곱의 미분 | D(sin(x)^2) = sin(2*x)
+코사인 제곱의 미분 | D(cos(x)^2) = -sin(2*x)
+로그 코사인의 미분 | D(log(cos(x))) = -tan(x)
+로그 사인의 미분 | D(log(sin(x))) = cot(x)
+로그 시컨트 더하기 탄젠트의 미분 | D(log(sec(x)+tan(x))) = sec(x)
+쌍곡선 사인의 미분 | D(sinh(x)) = cosh(x)
+쌍곡선 코사인의 미분 | D(cosh(x)) = sinh(x)
+쌍곡선 탄젠트의 미분 | D(tanh(x)) = 1-tanh(x)^2
+로지스틱 함수의 미분 | D(1/(1+exp(-x))) = 1/(1+exp(-x))*(1-1/(1+exp(-x)))
+아크사인의 미분 | D(f)*sqrt(1-x^2) = 1 | sin(f) = x; cos(f) = sqrt(1-x^2)
+아크코사인의 미분 | D(f)*sqrt(1-x^2) = -1 | cos(f) = x; sin(f) = sqrt(1-x^2)
+아크탄젠트의 미분 | D(f) = 1/(1+x^2) | sin(f) = x*cos(f); cos(f) != 0
+역함수로서의 로그의 미분 | D(f) = 1/x | exp(f) = x
+원의 접선의 기울기(음함수 미분) | x+f*D(f) = 0 | x^2+f^2 = r^2
+타원의 접선의 기울기(음함수 미분) | b^2*x+a^2*f*D(f) = 0 | b^2*x^2+a^2*f^2 = a^2*b^2
+쌍곡선 xy = c의 접선의 기울기 | x*D(f) = -f | x*f = c
+# 두 번 미분과 미분방정식 | calc
+곱의 둘째 도함수 | D(D(f*g)) = D(D(f))*g+2*D(f)*D(g)+f*D(D(g))
+사인의 둘째 도함수 | D(D(sin(x))) = -sin(x)
+코사인의 둘째 도함수 | D(D(cos(x))) = -cos(x)
+지수함수의 둘째 도함수 | D(D(exp(a*x))) = a^2*exp(a*x)
+x³의 셋째 도함수 | D(D(D(x^3))) = 6
+로그의 둘째 도함수 | D(D(log(x))) = -1/x^2
+제곱의 둘째 도함수 | D(D(f^2)) = 2*D(f)^2+2*f*D(D(f))
+지수 성장 방정식의 풀이 | D(c*exp(k*x)) = k*(c*exp(k*x))
+지수 성장 방정식의 풀이는 하나뿐 | D(f*exp(-k*x)) = 0 | D(f) = k*f
+단진동 방정식의 풀이 | D(D(a*cos(k*x)+b*sin(k*x))) = -k^2*(a*cos(k*x)+b*sin(k*x))
+단진동의 에너지 보존 | D(D(f)^2+k^2*f^2) = 0 | D(D(f)) = -k^2*f
+쌍곡선함수의 미분방정식 | D(D(a*cosh(x)+b*sinh(x))) = a*cosh(x)+b*sinh(x)
+감쇠 진동 방정식의 풀이 | D(D(exp(-a*x)*cos(b*x)))+2*a*D(exp(-a*x)*cos(b*x))+(a^2+b^2)*exp(-a*x)*cos(b*x) = 0
+중근일 때 이계 미분방정식의 풀이 | D(D(x*exp(a*x)))-2*a*D(x*exp(a*x))+a^2*x*exp(a*x) = 0
+로지스틱 미분방정식의 풀이 | D(1/(1+c*exp(-x))) = 1/(1+c*exp(-x))*(1-1/(1+c*exp(-x)))
+뉴턴의 냉각 법칙의 풀이 | D(c+a*exp(-k*x)) = -k*(c+a*exp(-k*x)-c)
+일계 선형 미분방정식의 적분인자 | D(exp(g)*f) = exp(g)*q | D(f) = q-D(g)*f
+변수분리형 미분방정식 | D(f^2-x^2) = 0 | f*D(f) = x
+베르누이 미분방정식의 치환 | D(1/f) = -p/f-q | D(f) = p*f+q*f^2
+론스키 행렬식(아벨의 항등식) | D(f*D(g)-g*D(f)) = -p*(f*D(g)-g*D(f)) | D(D(f)) = -p*D(f)-q*f; D(D(g)) = -p*D(g)-q*g
+론스키 행렬식의 미분 | D(f*D(g)-g*D(f)) = f*D(D(g))-g*D(D(f))
+사인과 코사인의 론스키 행렬식 | sin(x)*D(cos(x))-cos(x)*D(sin(x)) = -1
+오일러–코시 미분방정식의 풀이 | x^2*D(D(x^n)) = n*(n-1)*x^n
+에너지 보존(퍼텐셜 안의 운동) | D(m*D(f)^2/2+k*f^2/2) = 0 | D(D(f)) = -k*f/m
+각운동량 보존(중심력) | D(f*D(g)-g*D(f)) = 0 | D(D(f)) = -h*f; D(D(g)) = -h*g
+벨트라미 항등식(최소작용의 첫 적분) | D(D(f)^2/2-sin(f)) = 0 | D(D(f)) = cos(f)
+자유낙하 | D(D(h-x^2*g/2)) = 0 | D(D(h)) = g; D(g) = 0

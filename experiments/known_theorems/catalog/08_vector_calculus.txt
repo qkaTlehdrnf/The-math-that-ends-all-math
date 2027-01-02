@@ -1,0 +1,65 @@
+# 편미분과 벡터 미적분(f, g, h는 x, y, z의 함수, F, G는 벡터장) | vcalc
+편미분의 순서는 바꿔도 같다(슈바르츠·클레로 정리) | Dx(Dy(f)) = Dy(Dx(f))
+세 번 편미분의 순서 | Dx(Dy(Dz(f))) = Dz(Dy(Dx(f)))
+편미분의 곱의 법칙 | Dx(f*g) = Dx(f)*g+f*Dx(g)
+편미분의 연쇄법칙 | Dy(sin(f)) = cos(f)*Dy(f)
+기울기의 회전은 0 | curl(grad(f)) = vec(0,0,0)
+회전의 발산은 0 | div(curl(F)) = 0
+기울기의 발산은 라플라시안 | div(grad(f)) = lap(f)
+기울기의 덧셈 | grad(f+g) = grad(f)+grad(g)
+기울기의 곱의 법칙 | grad(f*g) = g*grad(f)+f*grad(g)
+기울기의 몫의 법칙 | grad(f/g) = (g*grad(f)-f*grad(g))/g^2
+기울기의 연쇄법칙(지수) | grad(exp(f)) = exp(f)*grad(f)
+기울기의 연쇄법칙(제곱) | grad(f^2) = 2*f*grad(f)
+발산의 덧셈 | div(F+G) = div(F)+div(G)
+발산의 곱의 법칙 | div(f*F) = f*div(F)+dot(grad(f),F)
+회전의 덧셈 | curl(F+G) = curl(F)+curl(G)
+회전의 곱의 법칙 | curl(f*F) = f*curl(F)+cross(grad(f),F)
+외적의 발산 | div(cross(F,G)) = dot(G,curl(F))-dot(F,curl(G))
+외적의 회전 | curl(cross(F,G)) = div(G)*F-div(F)*G+along(G,F)-along(F,G)
+내적의 기울기 | grad(dot(F,G)) = along(F,G)+along(G,F)+cross(F,curl(G))+cross(G,curl(F))
+회전의 회전 | curl(curl(F)) = grad(div(F))-lap(F)
+벡터 라플라시안의 발산 | div(lap(F)) = lap(div(F))
+벡터 라플라시안의 회전 | curl(lap(F)) = lap(curl(F))
+라플라시안의 곱의 법칙 | lap(f*g) = f*lap(g)+2*dot(grad(f),grad(g))+g*lap(f)
+그린 항등식의 미분 꼴 | div(f*grad(g)-g*grad(f)) = f*lap(g)-g*lap(f)
+두 기울기의 외적은 발산이 0 | div(cross(grad(f),grad(g))) = 0
+두 기울기의 외적의 벡터 퍼텐셜 | curl(f*grad(g)) = cross(grad(f),grad(g))
+램 벡터 항등식 | along(F,F) = grad(sq(F)/2)-cross(F,curl(F))
+위치벡터의 발산은 3 | div(vec(x,y,z)) = 3
+위치벡터의 회전은 0 | curl(vec(x,y,z)) = vec(0,0,0)
+거리 제곱의 기울기 | grad(x^2+y^2+z^2) = 2*vec(x,y,z)
+거리의 기울기 | grad(sqrt(x^2+y^2+z^2)) = vec(x,y,z)/sqrt(x^2+y^2+z^2)
+거리 제곱의 라플라시안 | lap(x^2+y^2+z^2) = 6
+1/r은 조화함수이다(뉴턴 퍼텐셜) | lap(1/sqrt(x^2+y^2+z^2)) = 0
+역제곱 힘의 발산은 0 | div(vec(x,y,z)/sqrt(x^2+y^2+z^2)^3) = 0
+역제곱 힘의 회전은 0 | curl(vec(x,y,z)/sqrt(x^2+y^2+z^2)^3) = vec(0,0,0)
+회전 운동의 회전은 각속도의 두 배 | curl(cross(vec(a,b,c),vec(x,y,z))) = 2*vec(a,b,c)
+로그 퍼텐셜은 평면에서 조화함수이다 | lap2(log(x^2+y^2)) = 0
+x²−y²은 조화함수이다 | lap2(x^2-y^2) = 0
+지수함수와 사인의 곱은 조화함수이다 | lap2(exp(x)*sin(y)) = 0
+동차함수의 오일러 정리(이차식) | x*Dx(a*x^2+b*x*y+c*y^2)+y*Dy(a*x^2+b*x*y+c*y^2) = 2*(a*x^2+b*x*y+c*y^2)
+코시–리만 방정식이면 실수부는 조화함수 | Dx(Dx(f))+Dy(Dy(f)) = 0 | Dx(f) = Dy(g); Dy(f) = -Dx(g)
+코시–리만 방정식이면 허수부는 조화함수 | Dx(Dx(g))+Dy(Dy(g)) = 0 | Dx(f) = Dy(g); Dy(f) = -Dx(g)
+코시–리만 방정식이면 두 기울기는 수직 | Dx(f)*Dx(g)+Dy(f)*Dy(g) = 0 | Dx(f) = Dy(g); Dy(f) = -Dx(g)
+z²의 실수부와 허수부는 코시–리만 방정식을 만족한다 | vec(Dx(x^2-y^2),Dy(x^2-y^2)) = vec(Dy(2*x*y),-Dx(2*x*y))
+파동방정식의 풀이(사인파) | Dt(Dt(sin(k*(x-c*t)))) = c^2*Dx(Dx(sin(k*(x-c*t))))
+열방정식의 풀이(사인파) | Dt(exp(-k^2*t)*sin(k*x)) = Dx(Dx(exp(-k^2*t)*sin(k*x)))
+평면파의 헬름홀츠 방정식 | lap(cos(a*x+b*y+c*z)) = -(a^2+b^2+c^2)*cos(a*x+b*y+c*z)
+평면파 꼴 전자기파의 발산 조건 | div(cos(c*z)*vec(a,b,0)) = 0
+# 그린 정리와 그 친구들(직사각형, 직육면체에서) | vcalc
+그린 정리 | rect(Dx(Q)-Dy(P)) = Iy(X1(Q))-Iy(X0(Q))-Ix(Y1(P))+Ix(Y0(P))
+그린 정리(선속 꼴) | rect(Dx(P)+Dy(Q)) = Iy(X1(P))-Iy(X0(P))+Ix(Y1(Q))-Ix(Y0(Q))
+직사각형의 넓이(이중적분) | rect(1) = (b-a)*(d-c)
+푸비니 정리(적분 순서 바꾸기) | rect(Dx(Dy(f))) = X1(Y1(f))-X0(Y1(f))-X1(Y0(f))+X0(Y0(f))
+기울기 장의 순환은 0 | rect(Dx(Dy(f))-Dy(Dx(f))) = 0
+발산 정리(가우스 정리) | box(div(F)) = Iz(Iy(X1(F1)-X0(F1)))+Iz(Ix(Y1(F2)-Y0(F2)))+Iy(Ix(Z1(F3)-Z0(F3)))
+발산 정리로 구한 부피 | box(div(vec(x,y,z))) = 3*(b-a)*(d-c)*(k-e)
+스토크스 정리(평평한 직사각형) | rect(dot(curl(F),vec(0,0,1))) = Iy(X1(F2))-Iy(X0(F2))-Ix(Y1(F1))+Ix(Y0(F1))
+그린 제1 항등식(벽에서 0) | rect(f*lap2(g)) = -rect(Dx(f)*Dx(g)+Dy(f)*Dy(g)) | X0(f) = 0; X1(f) = 0; Y0(f) = 0; Y1(f) = 0
+그린 제2 항등식(벽에서 0) | rect(f*lap2(g)-g*lap2(f)) = 0 | X0(f) = 0; X1(f) = 0; Y0(f) = 0; Y1(f) = 0; X0(g) = 0; X1(g) = 0; Y0(g) = 0; Y1(g) = 0
+디리클레 에너지(벽에서 0) | rect(f*lap2(f)) = -rect(Dx(f)^2+Dy(f)^2) | X0(f) = 0; X1(f) = 0; Y0(f) = 0; Y1(f) = 0
+벽에서 0인 벡터장의 발산의 적분은 0 | rect(Dx(P)+Dy(Q)) = 0 | X0(P) = 0; X1(P) = 0; Y0(Q) = 0; Y1(Q) = 0
+질량 보존(벽을 지나지 않는 흐름) | Dt(rect(g)) = 0 | Dt(g) = -Dx(g*P)-Dy(g*Q); X0(P) = 0; X1(P) = 0; Y0(Q) = 0; Y1(Q) = 0
+열방정식의 에너지 감소 | Dt(rect(f^2/2)) = -k*rect(Dx(f)^2+Dy(f)^2) | Dt(f) = k*lap2(f); X0(f) = 0; X1(f) = 0; Y0(f) = 0; Y1(f) = 0
+파동방정식의 에너지 보존 | Dt(Ix(g^2/2+Dx(f)^2/2)) = 0 | Dt(f) = g; Dt(g) = Dx(Dx(f)); X0(g) = 0; X1(g) = 0

@@ -1,0 +1,370 @@
+{
+ "true": [
+  {
+   "name": "소크라테스는 죽는다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 4,
+   "vectors": 7,
+   "largest": 3
+  },
+  {
+   "name": "모두에게 참이면 누군가에게 참이다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 4,
+   "vectors": 7,
+   "largest": 3
+  },
+  {
+   "name": "‘모두는 아니다’는 ‘아닌 것이 있다’와 같다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 1,
+   "vectors": 3,
+   "largest": 3
+  },
+  {
+   "name": "‘있지 않다’는 ‘모두 아니다’와 같다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 1,
+   "vectors": 3,
+   "largest": 3
+  },
+  {
+   "name": "‘모든’은 ‘그리고’로 나뉜다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 8,
+   "vectors": 19,
+   "largest": 3
+  },
+  {
+   "name": "‘어떤’은 ‘또는’으로 나뉜다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 8,
+   "vectors": 23,
+   "largest": 3
+  },
+  {
+   "name": "모두가 좋아하는 하나가 있으면, 누구나 좋아하는 것이 있다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 5,
+   "vectors": 11,
+   "largest": 3
+  },
+  {
+   "name": "술집의 역설",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 7,
+   "largest": 3
+  },
+  {
+   "name": "이발사의 역설: 그런 이발사는 없다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 7,
+   "largest": 3
+  },
+  {
+   "name": "러셀의 역설: 자기를 담지 않는 집합만 모은 집합은 없다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 7,
+   "largest": 3
+  },
+  {
+   "name": "칸토어 정리의 핵심: 목록에 없는 모임이 늘 있다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 8,
+   "vectors": 17,
+   "largest": 3
+  },
+  {
+   "name": "부분집합은 이어진다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 13,
+   "vectors": 31,
+   "largest": 3
+  },
+  {
+   "name": "서로 부분집합이면 같다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 14,
+   "vectors": 33,
+   "largest": 3
+  },
+  {
+   "name": "빈 집합은 모두의 부분집합",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 8,
+   "vectors": 15,
+   "largest": 3
+  },
+  {
+   "name": "같음은 거꾸로 써도 이어 써도 된다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 5,
+   "vectors": 13,
+   "largest": 3
+  },
+  {
+   "name": "일대일 함수 둘을 이으면 일대일",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 9,
+   "vectors": 19,
+   "largest": 3
+  },
+  {
+   "name": "전부 덮는 함수 둘을 이으면 전부 덮는다",
+   "seconds": 0.06,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 10,
+   "vectors": 19,
+   "largest": 3
+  },
+  {
+   "name": "항등원은 하나뿐",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "proved",
+   "lines": 6,
+   "vectors": 11,
+   "largest": 3
+  },
+  {
+   "name": "가장 큰 수는 없다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 5,
+   "largest": 3
+  },
+  {
+   "name": "어떤 수보다도 큰 수가 있다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 5,
+   "largest": 3
+  },
+  {
+   "name": "두 수 사이에 늘 다른 수가 있다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 4,
+   "vectors": 9,
+   "largest": 3
+  },
+  {
+   "name": "크기는 이어진다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 5,
+   "vectors": 13,
+   "largest": 3
+  },
+  {
+   "name": "삼각부등식",
+   "seconds": 0.02,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 13,
+   "vectors": 27,
+   "largest": 3
+  },
+  {
+   "name": "절댓값은 0 이상",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 7,
+   "vectors": 13,
+   "largest": 3
+  },
+  {
+   "name": "모든 양수보다 작은 0 이상의 수는 0뿐",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 3,
+   "vectors": 9,
+   "largest": 3
+  },
+  {
+   "name": "두 양수보다 크지 않은 양수가 있다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 6,
+   "vectors": 15,
+   "largest": 3
+  },
+  {
+   "name": "두 수보다 작지 않은 수가 있다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 6,
+   "vectors": 11,
+   "largest": 3
+  },
+  {
+   "name": "변하지 않는 함수의 미분은 0",
+   "seconds": 0.2,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 27,
+   "vectors": 59,
+   "largest": 3
+  },
+  {
+   "name": "x의 미분은 1",
+   "seconds": 1.37,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 17,
+   "vectors": 39,
+   "largest": 3
+  },
+  {
+   "name": "x²의 미분은 2x",
+   "seconds": 3.29,
+   "hints": false,
+   "numbers": true,
+   "result": "proved",
+   "lines": 18,
+   "vectors": 39,
+   "largest": 3
+  },
+  {
+   "name": "합의 미분은 미분의 합",
+   "seconds": 1.03,
+   "hints": true,
+   "numbers": true,
+   "result": "proved",
+   "lines": 22,
+   "vectors": 55,
+   "largest": 3
+  },
+  {
+   "name": "수열의 극한: 합의 극한은 극한의 합",
+   "seconds": 0.84,
+   "hints": true,
+   "numbers": true,
+   "result": "proved",
+   "lines": 22,
+   "vectors": 49,
+   "largest": 3
+  }
+ ],
+ "wrong": [
+  {
+   "name": "누구나 좋아하는 것이 있으면, 모두가 좋아하는 하나가 있다",
+   "seconds": 10.01,
+   "hints": false,
+   "numbers": false,
+   "result": "stopped"
+  },
+  {
+   "name": "누군가에게 참이면 모두에게 참이다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "no proof"
+  },
+  {
+   "name": "‘어떤’은 ‘그리고’로 모인다",
+   "seconds": 0.0,
+   "hints": false,
+   "numbers": false,
+   "result": "no proof"
+  },
+  {
+   "name": "가장 큰 수가 있다",
+   "seconds": 10.01,
+   "hints": false,
+   "numbers": true,
+   "result": "stopped"
+  },
+  {
+   "name": "작거나 같으면 작다",
+   "seconds": 0.01,
+   "hints": false,
+   "numbers": true,
+   "result": "no proof"
+  },
+  {
+   "name": "합의 미분은 첫째 미분과 같다",
+   "seconds": 10.43,
+   "hints": false,
+   "numbers": true,
+   "result": "stopped"
+  }
+ ],
+ "axes": 256,
+ "shared": 15
+}

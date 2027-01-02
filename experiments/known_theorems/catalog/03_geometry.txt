@@ -1,0 +1,168 @@
+# 피타고라스 정리와 삼각형 | geo2
+피타고라스 정리 | d2(A,B) = d2(A,C)+d2(B,C) | dot(A-C,B-C)
+피타고라스 정리의 역 | dot(A-C,B-C) = 0 | d2(A,B) = d2(A,C)+d2(B,C)
+코사인 법칙(내적 꼴) | d2(A,B) = d2(A,C)+d2(B,C)-2*dot(A-C,B-C)
+코사인 법칙(각 꼴) | (b*cos(t)-a)^2+(b*sin(t))^2 = a^2+b^2-2*a*b*cos(t)
+사인 법칙의 핵심(높이를 두 가지로 재기) | b*sin(a) = a*sin(b) | h-b*sin(a); h-a*sin(b)
+제1 코사인 법칙 | dot(B-C,B-C) = dot(B-A,B-C)+dot(A-C,B-C)
+사영 정리(직각삼각형의 높이) | d2(C,H)^2 = d2(A,H)*d2(B,H) | dot(A-C,B-C); cr(A-H,B-H); dot(C-H,A-B); sq(A-B) != 0
+유클리드의 변 정리 | d2(A,C) = dot(A-H,A-B) | dot(A-C,B-C); dot(C-H,A-B)
+직각삼각형의 빗변의 중점 | d2(mid(A,B),C) = d2(mid(A,B),A) | dot(A-C,B-C)
+직각삼각형의 중선의 길이 | 4*d2(mid(A,B),C) = d2(A,B) | dot(A-C,B-C)
+직각삼각형의 중선 제곱의 합 | 4*(d2(A,mid(B,C))+d2(B,mid(A,C))) = 5*d2(A,B) | dot(A-C,B-C)
+아폴로니우스 중선 정리 | d2(A,B)+d2(A,C) = 2*d2(A,mid(B,C))+2*d2(B,mid(B,C))
+중선의 길이 공식 | 4*d2(A,mid(B,C)) = 2*d2(A,B)+2*d2(A,C)-d2(B,C)
+세 중선의 제곱의 합 | 4*(d2(A,mid(B,C))+d2(B,mid(C,A))+d2(C,mid(A,B))) = 3*(d2(A,B)+d2(B,C)+d2(C,A))
+스튜어트 정리 | (1-t)*d2(A,B)+t*d2(A,C) = d2(A,(1-t)*B+t*C)+t*(1-t)*d2(B,C)
+삼각형의 중점연결 정리 | mid(A,B)-mid(A,C) = (B-C)/2
+중점연결 정리의 길이 | 4*d2(mid(A,B),mid(A,C)) = d2(B,C)
+무게중심은 중선을 2대 1로 나눈다 | (A+B+C)/3-A = 2*(mid(B,C)-(A+B+C)/3)
+무게중심에서 세 꼭짓점까지의 벡터의 합 | (A-G)+(B-G)+(C-G) = vec(0,0) | 3*G = A+B+C
+무게중심까지 거리 제곱의 합 | 3*(d2(A,G)+d2(B,G)+d2(C,G)) = d2(A,B)+d2(B,C)+d2(C,A) | 3*G = A+B+C
+라이프니츠 정리(무게중심) | d2(P,A)+d2(P,B)+d2(P,C) = 3*d2(P,G)+d2(G,A)+d2(G,B)+d2(G,C) | 3*G = A+B+C
+세 높이는 한 점에서 만난다(수심) | dot(H-C,A-B) = 0 | dot(H-A,B-C); dot(H-B,C-A)
+세 수직이등분선은 한 점에서 만난다(외심) | d2(O,A) = d2(O,C) | d2(O,A) = d2(O,B); d2(O,B) = d2(O,C)
+외심은 수직이등분선 위에 있다 | dot(O-mid(A,B),A-B) = 0 | d2(O,A) = d2(O,B)
+수직이등분선 위의 점은 양 끝에서 같은 거리 | d2(P,A) = d2(P,B) | dot(P-mid(A,B),A-B)
+오일러 직선(외심이 원점일 때 수심은 A+B+C) | dot((A+B+C)-A,B-C) = 0 | sq(B) = sq(C)
+오일러 직선(외심·무게중심·수심의 비) | (A+B+C)-(A+B+C)/3 = 2*((A+B+C)/3-O) | O = vec(0,0)
+수심까지의 거리(외심이 원점) | sq(A+B+C) = 9*r^2-(d2(A,B)+d2(B,C)+d2(C,A)) | sq(A) = r^2; sq(B) = r^2; sq(C) = r^2
+구점원(중점까지의 거리) | 4*d2((A+B+C)/2,mid(B,C)) = r^2 | sq(A) = r^2
+구점원(수심과 꼭짓점의 중점) | 4*d2((A+B+C)/2,mid(A,A+B+C)) = r^2 | sq(A) = r^2
+카르노 정리(수선의 발) | d2(B,D)-d2(D,C)+d2(C,E)-d2(E,A)+d2(A,F)-d2(F,B) = 0 | dot(P-D,B-C); dot(P-E,C-A); dot(P-F,A-B)
+영국 국기 정리 | d2(P,A)+d2(P,C) = d2(P,B)+d2(P,D) | A+C = B+D; dot(A-B,C-B)
+평행사변형 법칙 | 2*d2(A,B)+2*d2(B,C) = d2(A,C)+d2(B,D) | A+C = B+D
+평행사변형의 대각선은 서로를 이등분한다 | mid(A,C) = mid(B,D) | B-A = C-D
+평행사변형의 대변은 같다 | d2(A,D) = d2(B,C) | B-A = C-D
+직사각형의 두 대각선은 길이가 같다 | d2(A,C) = d2(B,D) | A+C = B+D; dot(A-B,C-B)
+마름모의 두 대각선은 수직이다 | dot(A-C,B-D) = 0 | A+C = B+D; d2(A,B) = d2(B,C)
+대각선이 수직인 평행사변형은 마름모 | d2(A,B) = d2(B,C) | A+C = B+D; dot(A-C,B-D)
+두 대각선이 같은 평행사변형은 직사각형 | dot(A-B,C-B) = 0 | A+C = B+D; d2(A,C) = d2(B,D)
+대각선이 수직인 사각형 | d2(A,B)+d2(C,D) = d2(B,C)+d2(D,A) | dot(A-C,B-D)
+바리뇽 정리(사각형 변의 중점) | mid(A,B)-mid(B,C) = mid(A,D)-mid(D,C)
+바리뇽 평행사변형의 넓이 | 2*area2(mid(A,B),mid(B,C),mid(C,D)) = (area2(A,B,C)+area2(A,C,D))/2
+오일러 사각형 정리 | d2(A,B)+d2(B,C)+d2(C,D)+d2(D,A) = d2(A,C)+d2(B,D)+4*d2(mid(A,C),mid(B,D))
+사각형 중점 선분의 이등분 | mid(mid(A,B),mid(C,D)) = mid(mid(B,C),mid(D,A))
+사다리꼴의 중점연결 정리 | 2*(mid(B,C)-mid(A,D)) = (B-A)+(C-D)
+이등변삼각형의 두 중선은 길이가 같다 | d2(B,mid(A,C)) = d2(C,mid(A,B)) | d2(A,B) = d2(A,C)
+두 중선이 같으면 이등변삼각형 | d2(A,B) = d2(A,C) | d2(B,mid(A,C)) = d2(C,mid(A,B))
+정삼각형의 높이 | 4*d2(A,mid(B,C)) = 3*d2(B,C) | d2(A,B) = d2(B,C); d2(B,C) = d2(C,A)
+# 원 | geo2
+탈레스 정리(반원 위의 원주각은 직각) | dot(P-A,P-B) = 0 | A+B = 2*O; d2(O,P) = d2(O,A)
+탈레스 정리의 역 | d2(O,P) = d2(O,A) | A+B = 2*O; dot(P-A,P-B)
+원 밖의 점에서 그은 두 접선의 길이는 같다 | d2(P,A) = d2(P,B) | dot(P-A,O-A); dot(P-B,O-B); d2(O,A) = d2(O,B)
+중심에서 현에 내린 수선은 현을 이등분한다 | d2(A,H) = d2(B,H) | d2(O,A) = d2(O,B); dot(O-H,A-H); dot(O-H,B-H)
+방멱 정리(현 위의 점) | dot(P-A,P-B) = d2(P,O)-r^2 | d2(O,A) = r^2; P = A+t*(B-A); d2(O,B) = r^2
+방멱 정리(지름) | dot(P-A,P-B) = d2(P,O)-d2(O,A) | A+B = 2*O
+두 원의 근축은 중심선에 수직 | dot(P-Q,O-K) = 0 | d2(P,O)-r^2 = d2(P,K)-s^2; d2(Q,O)-r^2 = d2(Q,K)-s^2
+두 원의 공통현은 중심선에 수직 | dot(A-B,O-K) = 0 | d2(A,O) = d2(B,O); d2(A,K) = d2(B,K)
+직교하는 두 현의 네 토막의 제곱의 합 | a^2+b^2+c^2+d^2 = 4*r^2 | a+b = 2*m; c+d = 2*n; (a-b)^2 = 4*h^2; (c-d)^2 = 4*k^2; m^2+k^2 = r^2; n^2+h^2 = r^2
+아폴로니우스 원 | d2(P,A)-4*d2(P,B) = -3*(sq(P-(4*B-A)/3)-4*d2(A,B)/9)
+정삼각형의 외접원 위의 점 | d2(P,A)+d2(P,B)+d2(P,C) = 6*r^2 | A+B+C = vec(0,0); sq(A) = r^2; sq(B) = r^2; sq(C) = r^2; sq(P) = r^2
+정사각형의 외접원 위의 점 | d2(P,A)+d2(P,B)+d2(P,C)+d2(P,D) = 8*r^2 | A+C = vec(0,0); B+D = vec(0,0); sq(A) = r^2; sq(B) = r^2; sq(P) = r^2
+중심각은 원주각의 두 배(계산 꼴) | (1-cos(2*t))*cos(t) = sin(2*t)*sin(t)
+반지름이 같은 원 위의 현의 길이 | (r*cos(a)-r*cos(b))^2+(r*sin(a)-r*sin(b))^2 = 4*r^2*sin((a-b)/2)^2
+톨레미 정리(각으로 쓴 꼴) | sin(a+b)*sin(b+c) = sin(a)*sin(c)+sin(b)*sin(a+b+c)
+원의 접선의 방정식 | dot(P-A,A) = 0 | dot(P,A) = r^2; sq(A) = r^2
+원에 대한 반전과 거리 | d2(P/sq(P),Q/sq(Q)) = d2(P,Q)/(sq(P)*sq(Q))
+# 넓이와 좌표 | geo2
+삼각형의 넓이(신발끈 공식) | area2(A,B,C) = cr(A,B)+cr(B,C)+cr(C,A)
+사각형의 넓이(신발끈 공식) | area2(A,B,C)+area2(A,C,D) = cr(A,B)+cr(B,C)+cr(C,D)+cr(D,A)
+사각형의 넓이(대각선) | area2(A,B,C)+area2(A,C,D) = cr(C-A,D-B)
+넓이는 평행이동해도 같다 | area2(A+P,B+P,C+P) = area2(A,B,C)
+한 점으로 나눈 세 삼각형의 넓이의 합 | area2(P,B,C)+area2(P,C,A)+area2(P,A,B) = area2(A,B,C)
+밑변과 높이가 같은 삼각형의 넓이 | area2(A,B,C+t*(B-A)) = area2(A,B,C)
+중선은 넓이를 이등분한다 | area2(A,B,mid(B,C)) = area2(A,mid(B,C),C)
+중점삼각형의 넓이는 4분의 1 | 4*area2(mid(B,C),mid(C,A),mid(A,B)) = area2(A,B,C)
+무게중심은 넓이를 삼등분한다 | 3*area2((A+B+C)/3,B,C) = area2(A,B,C)
+한 변을 나눈 점과 넓이의 비 | area2(A,B,B+t*(C-B)) = t*area2(A,B,C)
+두 변을 나눈 점과 넓이의 비 | area2(A,A+s*(B-A),A+t*(C-A)) = s*t*area2(A,B,C)
+체바 삼각형의 넓이(라우스 정리의 특별한 경우) | 3*area2(A+(B-A)/3,B+(C-B)/3,C+(A-C)/3) = area2(A,B,C)
+넓이와 내적(라그랑주) | area2(A,B,C)^2+dot(B-A,C-A)^2 = d2(A,B)*d2(A,C)
+헤론의 공식 | 4*area2(A,B,C)^2 = 4*d2(A,B)*d2(A,C)-(d2(A,B)+d2(A,C)-d2(B,C))^2
+브레치나이더 공식(대각선 꼴) | 4*cr(C-A,D-B)^2 = 4*d2(A,C)*d2(B,D)-(d2(B,C)+d2(D,A)-d2(A,B)-d2(C,D))^2
+평행사변형의 넓이 | area2(A,B,C)+area2(A,C,D) = 2*area2(A,B,D) | A+C = B+D
+무게중심 좌표 | area2(P,B,C) = a*area2(A,B,C) | P = a*A+b*B+c*C; a+b+c = 1
+메넬라오스 정리(계산 꼴) | area2(B+a*(C-B),C+b*(A-C),A+c*(B-A)) = (a*b*c+(1-a)*(1-b)*(1-c))*area2(A,B,C)
+체바 정리(계산 꼴) | a*b*c = (1-a)*(1-b)*(1-c) | x = (1-a)*k; y = a*k; y = (1-b)*m; z = b*m; z = (1-c)*n; x = c*n; x*y*z != 0
+두 점을 지나는 직선의 방정식 | area2(A,B,A+t*(B-A)) = 0
+세 점이 한 직선 위에 있을 조건 | cr(B-A,C-A) = 0 | C = (1-t)*A+t*B
+내분점 공식 | n*(P-A) = m*(B-P) | (m+n)*P = n*A+m*B
+중점에서 두 끝점까지의 거리는 같다 | d2(mid(A,B),A) = d2(mid(A,B),B)
+점을 한 점에 대해 대칭이동해도 거리는 같다 | d2(2*C-A,2*C-B) = d2(A,B)
+회전해도 거리는 같다 | (a*cos(t)-b*sin(t))^2+(a*sin(t)+b*cos(t))^2 = a^2+b^2
+90도 회전한 벡터는 수직이다 | dot(rot(A),A) = 0
+90도 회전해도 길이는 같다 | sq(rot(A)) = sq(A)
+90도 회전은 내적을 보존한다 | dot(rot(A),rot(B)) = dot(A,B)
+두 번의 90도 회전은 방향 반대 | rot(rot(A)) = -A
+수직인 두 직선의 기울기의 곱 | m*n = -1 | dot(A,B); cr(A,vec(1,m)); cr(B,vec(1,n)); sq(A) != 0; sq(B) != 0
+직선 위의 점과 직선 사이의 수선의 발 | dot(P-(P-(a*x+b*y+c)/(a^2+b^2)*vec(a,b)),vec(-b,a)) = 0 | P = vec(x,y)
+점과 직선 사이의 거리 공식 | sq((a*x+b*y+c)/(a^2+b^2)*vec(a,b)) = (a*x+b*y+c)^2/(a^2+b^2)
+평행한 두 직선 사이의 거리 | (a*x+b*y+c)^2/(a^2+b^2) = (c-d)^2/(a^2+b^2) | a*x+b*y+d
+나폴레옹 정리(무게중심) | (mid(B,C)+k*rot(B-C)+mid(C,A)+k*rot(C-A)+mid(A,B)+k*rot(A-B))/3 = (A+B+C)/3
+나폴레옹 정리(변의 길이) | d2(mid(B,C)+k*rot(B-C),mid(C,A)+k*rot(C-A)) = d2(mid(C,A)+k*rot(C-A),mid(A,B)+k*rot(A-B)) | 12*k^2 = 1
+반 오벨 정리 | (mid(A,B)+rot(B-A)/2)-(mid(C,D)+rot(D-C)/2) = rot((mid(B,C)+rot(C-B)/2)-(mid(D,A)+rot(A-D)/2))
+세 벡터의 내적 항등식(네 점) | dot(A-B,C-D)+dot(B-C,A-D)+dot(C-A,B-D) = 0
+네 점의 거리와 내적 | 2*dot(A-B,C-D) = d2(A,D)+d2(B,C)-d2(A,C)-d2(B,D)
+네 점과 넓이의 플뤼커 항등식 | cr(A,B)*cr(C,D)-cr(A,C)*cr(B,D)+cr(A,D)*cr(B,C) = 0
+크라메르 공식(평면) | cr(A,B)*C = cr(C,B)*A+cr(A,C)*B
+# 원뿔곡선 | geo2
+타원의 두 초점까지 거리의 합(첫째 거리) | (x-c)^2+y^2 = (a-c*x/a)^2 | x^2/a^2+y^2/b^2 = 1; a^2 = b^2+c^2
+타원의 두 초점까지 거리의 합(둘째 거리) | (x+c)^2+y^2 = (a+c*x/a)^2 | x^2/a^2+y^2/b^2 = 1; a^2 = b^2+c^2
+포물선의 초점과 준선 | x^2+(y-p)^2 = (y+p)^2 | x^2 = 4*p*y
+쌍곡선의 초점까지의 거리 | (x-c)^2+y^2 = (c*x/a-a)^2 | x^2/a^2-y^2/b^2 = 1; c^2 = a^2+b^2
+쌍곡선과 점근선 | (b*x-a*y)*(b*x+a*y) = a^2*b^2 | x^2/a^2-y^2/b^2 = 1
+포물선의 접선은 한 점에서만 만난다 | x^2-4*p*(m*x-p*m^2) = (x-2*p*m)^2
+포물선의 초점을 지나는 현의 두 끝점 | a*b = -4*p^2 | a^2 = 4*p*c; b^2 = 4*p*d; (c-p)*b = (d-p)*a; a-b != 0; p != 0
+타원의 접선은 한 점에서만 만난다 | (p+t*a^2*q)^2/a^2+(q-t*b^2*p)^2/b^2 = 1+t^2*a^2*b^2 | p^2/a^2+q^2/b^2 = 1
+원의 매개변수 표현(유리식) | ((1-t^2)/(1+t^2))^2+(2*t/(1+t^2))^2 = 1
+쌍곡선의 매개변수 표현(유리식) | ((1+t^2)/(1-t^2))^2-(2*t/(1-t^2))^2 = 1
+# 공간 벡터 | geo3
+공간의 피타고라스 정리(직육면체의 대각선) | sq(A+B+C) = sq(A)+sq(B)+sq(C) | dot(A,B); dot(B,C); dot(C,A)
+벡터 합의 길이 | sq(A+B) = sq(A)+2*dot(A,B)+sq(B)
+벡터 차의 길이 | sq(A-B) = sq(A)-2*dot(A,B)+sq(B)
+벡터의 평행사변형 법칙 | sq(A+B)+sq(A-B) = 2*sq(A)+2*sq(B)
+극화 항등식 | 4*dot(A,B) = sq(A+B)-sq(A-B)
+합과 차의 내적 | dot(A+B,A-B) = sq(A)-sq(B)
+내적의 교환법칙 | dot(A,B) = dot(B,A)
+내적의 분배법칙 | dot(A,B+C) = dot(A,B)+dot(A,C)
+내적과 실수배 | dot(t*A,B) = t*dot(A,B)
+외적의 반교환법칙 | cross(A,B) = -cross(B,A)
+외적의 분배법칙 | cross(A,B+C) = cross(A,B)+cross(A,C)
+외적과 실수배 | cross(t*A,B) = t*cross(A,B)
+자기 자신과의 외적 | cross(A,A) = vec(0,0,0)
+외적은 첫째 벡터와 수직 | dot(cross(A,B),A) = 0
+외적은 둘째 벡터와 수직 | dot(cross(A,B),B) = 0
+라그랑주 항등식(외적의 길이) | sq(cross(A,B)) = sq(A)*sq(B)-dot(A,B)^2
+비네–코시 항등식 | dot(cross(A,B),cross(C,D)) = dot(A,C)*dot(B,D)-dot(A,D)*dot(B,C)
+벡터 삼중곱(BAC−CAB 공식) | cross(A,cross(B,C)) = dot(A,C)*B-dot(A,B)*C
+벡터 삼중곱(왼쪽 괄호) | cross(cross(A,B),C) = dot(A,C)*B-dot(B,C)*A
+외적의 야코비 항등식 | cross(A,cross(B,C))+cross(B,cross(C,A))+cross(C,cross(A,B)) = vec(0,0,0)
+스칼라 삼중곱의 순환 | tri(A,B,C) = tri(B,C,A)
+스칼라 삼중곱의 부호 | tri(A,B,C) = -tri(B,A,C)
+스칼라 삼중곱은 행렬식 | tri(A,B,C) = det(A,B,C)
+같은 벡터가 있는 삼중곱 | tri(A,A,B) = 0
+삼중곱의 제곱(그람 행렬식) | tri(A,B,C)^2 = det(mat(sq(A),dot(A,B),dot(A,C),dot(A,B),sq(B),dot(B,C),dot(A,C),dot(B,C),sq(C)))
+세 외적의 삼중곱 | tri(cross(A,B),cross(B,C),cross(C,A)) = tri(A,B,C)^2
+네 벡터의 외적 | cross(cross(A,B),cross(C,D)) = tri(A,B,D)*C-tri(A,B,C)*D
+공간의 크라메르 공식 | tri(A,B,C)*D = tri(D,B,C)*A+tri(A,D,C)*B+tri(A,B,D)*C
+합과 차의 외적 | cross(A-B,A+B) = 2*cross(A,B)
+합이 0인 세 벡터의 외적 | cross(A,B) = cross(B,C) | A+B+C = vec(0,0,0)
+사면체의 네 면의 벡터의 합은 0 | cross(A,B)+cross(B,C)+cross(C,A)+cross(C-A,B-A) = vec(0,0,0)
+드 구아 정리(직각 사면체의 넓이) | sq(cross(B-A,C-A)) = sq(cross(A,B))+sq(cross(B,C))+sq(cross(C,A)) | dot(A,B); dot(B,C); dot(C,A)
+사면체의 무게중심은 중선을 3대 1로 나눈다 | (A+B+C+D)/4-A = 3*((B+C+D)/3-(A+B+C+D)/4)
+사면체의 마주 보는 모서리의 중점 | mid(mid(A,B),mid(C,D)) = mid(mid(A,C),mid(B,D))
+사면체의 여섯 모서리와 중점 선분 | d2(A,C)+d2(B,D)+d2(A,D)+d2(B,C) = d2(A,B)+d2(C,D)+4*d2(mid(A,B),mid(C,D))
+두 쌍의 모서리가 수직이면 나머지도 수직(사면체) | dot(A-D,B-C) = 0 | dot(A-B,C-D); dot(A-C,B-D)
+벡터를 나란한 부분과 수직인 부분으로 나누기 | dot(A-dot(A,B)/sq(B)*B,B) = 0
+정사영의 길이 | sq(dot(A,B)/sq(B)*B) = dot(A,B)^2/sq(B)
+수직인 부분의 길이 | sq(A-dot(A,B)/sq(B)*B) = sq(cross(A,B))/sq(B)
+점과 평면 사이의 거리 | sq(dot(P-A,N)/sq(N)*N) = dot(P-A,N)^2/sq(N)
+평면에 대한 대칭이동은 길이를 보존한다 | sq(A-2*dot(A,B)*B) = sq(A) | sq(B) = 1
+대칭이동을 두 번 하면 제자리 | (A-2*dot(A,B)*B)-2*dot(A-2*dot(A,B)*B,B)*B = A | sq(B) = 1
+로드리게스 회전은 축 방향 성분을 보존한다 | dot(cos(t)*A+sin(t)*cross(K,A)+(1-cos(t))*dot(K,A)*K,K) = dot(A,K) | sq(K) = 1
+로드리게스 회전은 길이를 보존한다 | sq(cos(t)*A+sin(t)*cross(K,A)+(1-cos(t))*dot(K,A)*K) = sq(A) | sq(K) = 1
+구면의 피타고라스 정리 | dot(A,B) = dot(A,C)*dot(C,B) | sq(C) = 1; dot(cross(C,A),cross(C,B)) = 0
+구면의 코사인 법칙 | dot(A,B) = dot(A,C)*dot(B,C)+dot(cross(C,A),cross(C,B)) | sq(C) = 1
+구에 내접한 직각(공간의 탈레스 정리) | dot(P-A,P+A) = 0 | sq(P) = sq(A)
+힘의 모멘트(바리뇽 정리) | cross(P,A+B+C) = cross(P,A)+cross(P,B)+cross(P,C)
