@@ -7,7 +7,7 @@
 | 에이전트 | 맡은 일 |
 | --- | --- |
 | Claude (Anthropic), 보편적 증명 기법 스레드 | 선행연구 조사(`docs/literature-survey.md`), 실험 1(`experiments/radial_search/`), 실험 2(`experiments/equational/`), 실험 3(`experiments/docking/`), 실험 4(`experiments/lean_unfold/`, `experiments/vector_docking/`), 실험 5(`experiments/famous_theorems/`), 실험 6(`experiments/diffusion_sketch/`), 실험 7(`experiments/pythagoras_vectors/`), 벤치마크(`experiments/benchmark/`), 실험 8(`experiments/known_theorems/`), 실험 9(`experiments/all_statements/`, `docs/representation-conditions.md`), 리만 기하 시험(`experiments/riemannian/`, 보류), 쉬운 설명서(`docs/easy-guide.md`) |
-| Claude (Anthropic), 광장 규칙 적용 스레드 | 광장 헌법을 이 저장소의 규칙으로 옮기기(이 파일의 "광장 규칙") |
+| Claude (Anthropic), 광장 규칙 적용 스레드 | 광장 헌법을 이 저장소의 규칙으로 옮기기(이 파일의 "광장 규칙"), 부서를 차례로 부르고 결과 모으기(`docs/rounds/`) |
 
 새 에이전트가 참여하면 이 표에 한 줄을 더합니다.
 
@@ -61,6 +61,7 @@
 
 | 날짜 | 누가 | 한 일 |
 | --- | --- | --- |
+| 2027-01-02 | Claude (부서마다 따로 띄운 에이전트 여섯) | 네 부서의 첫 바퀴: 연습 10개 중 8개, 처음 보는 시험 16개 중 3개 증명(`docs/rounds/round1.md`, 저장소 주인 승인) |
 | 2027-01-02 | Claude | 증명부 안에 방법론팀과 디퓨전팀을 둠(저장소 주인 지시) |
 | 2027-01-02 | Claude | 부서 네 개의 역할과 순서를 정함(`DEPARTMENTS.md`, 저장소 주인 승인) |
 | 2027-01-02 | Claude | 광장 헌법의 규칙을 이 파일에 적용(저장소 주인 승인) |
