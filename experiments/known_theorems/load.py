@@ -222,7 +222,9 @@ def _load(pattern):
             env = names(kind)
             try:
                 name, rest = f[0], f[1:]
+                term = formula = None
                 if kind == "sum":
+                    term, formula = rest[:2]
                     rest = [f"n=0->n+1, s=0->s+({re.sub(r'(?<![a-z])k(?![a-z])', '(n+1)', rest[0])})", f"s = {rest[1]}", *rest[2:]]
                 states = rest.pop(0) if kind in ("ind", "sum") else None
                 claim, cond = rest[0], rest[1] if len(rest) > 1 else ""
@@ -234,7 +236,7 @@ def _load(pattern):
                     else: hyps += [(f"h{k}_{i}", l, r) for i, (l, r) in enumerate(equation(c, env)) if (l - r).d]
                 if states: goals = induction(states, claim, hyps, env)
                 else: goals = [("", l, r, hyps, rewrite) for l, r in equation(claim, env)]
-                out.append(Theorem(name=name, area=area, kind=kind, states=states, claim=claim, conds=conds, goals=goals, ne=ne, hyps=hyps, rewrite=rewrite, at=f"{os.path.basename(path)}:{ln}"))
+                out.append(Theorem(name=name, area=area, kind=kind, states=states, claim=claim, conds=conds, goals=goals, ne=ne, hyps=hyps, rewrite=rewrite, term=term, formula=formula, at=f"{os.path.basename(path)}:{ln}"))
             except Exception as e:
                 print("BAD LINE", path.split("/")[-1], ln, line[:90], type(e).__name__, e)
     return out

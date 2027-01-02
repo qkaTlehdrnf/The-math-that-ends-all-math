@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>정리 1000개의 증명</title>
+<meta name="claude:search" content="잘 알려진 수학 정리 1000개의 목록. 정리를 누르면 그 증명이 나오고, 사람이 읽는 글과 컴퓨터가 읽는 벡터 두 가지 형태로 볼 수 있다. 피타고라스 정리부터 그린 정리, 나비에–스토크스 에너지 등식까지 쉬운 것과 어려운 것이 모두 있다. 이름으로 찾는 증명 사전.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171f);--ink:light-dark(#171a2b,#f3f1ea);--sun:light-dark(#ffd43b,#3d3208);--soft:light-dark(#fff4c7,#242218);--blue:light-dark(#1f3fbf,#9db2ff);--red:light-dark(#c9261a,#ff8a78);--line:light-dark(#d9d8d0,#3a3c46);--faint:light-dark(#5f616d,#a9abb8);--on:light-dark(#fff,#15171f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+header,main{padding:clamp(20px,4vw,44px) max(5vw,16px)}header>*,main>*{max-width:860px;margin-inline:auto}
+header{background:var(--sun)}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,46px)}h2{font-size:26px;margin-top:36px}h3{font-size:20px;margin-top:24px}
+p{margin:0 0 12px}a{color:var(--blue)}sup,sub{line-height:0;font-size:.72em}
+input,select,button,.btn{font:16px "Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:10px;min-height:46px;padding:6px 14px}
+button,.btn{cursor:pointer;border-radius:23px;text-decoration:none;display:inline-flex;align-items:center}
+button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin-block:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#list ol{list-style:none;margin:0;padding:0}
+#list li{border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 76px}
+#list li a{display:grid;grid-template-columns:3em 1fr auto;gap:0 8px;padding:11px 0;color:inherit;text-decoration:none}
+#list li a:hover b{text-decoration:underline}#list b{color:var(--blue)}
+#list .no{color:var(--faint);font-variant-numeric:tabular-nums}#list .f{grid-column:2/-1;font-size:15px}
+.cnt{color:var(--faint);font-size:14px}
+.claim{font-size:clamp(19px,3.6vw,25px);line-height:1.55;margin:6px 0 12px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:22px}.tabs button{justify-content:center;border-radius:12px;min-height:52px;text-align:center}
+.key{background:var(--soft);padding:16px 18px;border-radius:12px;margin-bottom:20px}.key p:last-child{margin:0}
+.eq{background:var(--soft);padding:10px 14px;border-radius:8px;margin:0 0 16px;max-height:60vh;overflow:auto}
+ol.steps{padding-inline-start:1.9em;margin:0 0 16px}ol.steps ol.steps{margin:6px 0;padding-inline-start:1.5em}
+.steps>li{margin-bottom:12px}.steps>li::marker{color:var(--faint)}
+.nm{font-weight:700;color:var(--blue)}.sm{display:block;font-size:15px;color:var(--faint)}.sm i{font-style:normal;color:var(--ink)}
+details{margin:4px 0}summary{cursor:pointer;min-height:36px;color:var(--blue)}details ul{margin:0;padding-inline-start:1.2em}details ul>li{margin-bottom:8px}
+.leg{margin-bottom:12px}.scroll{overflow-x:auto;margin-bottom:12px}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{border:1px solid var(--line);padding:5px 10px;text-align:center;font-weight:400;min-width:46px}
+th{font-size:14px;color:var(--faint)}td.z{color:var(--line)}td.g,th.g{background:var(--sun);color:var(--ink);font-weight:700}tbody th{color:var(--ink);text-align:start;white-space:nowrap}
+code{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.ax{font-size:15px}.ax span{display:inline-block;margin:0 14px 4px 0}u{text-decoration:none;color:var(--faint);font-size:13px;margin-inline-end:6px}
+.fm{list-style:none;padding:0}.fm li{border-top:1px solid var(--line);padding:9px 0}
+nav{display:flex;justify-content:space-between;gap:8px;margin-bottom:16px}
+[hidden]{display:none!important}
+</style></head><body>
+<section id="home">
+<header><h1>정리를 누르면 증명이 나온다</h1>
+<p>피타고라스 정리부터 나비에–스토크스 에너지 등식까지 1000개입니다. 증명마다 <b>사람이 읽는 글</b>과 <b>컴퓨터가 읽는 벡터</b>가 있습니다.</p>
+<div class="find"><input id="q" type="search" placeholder="이름이나 번호로 찾기" aria-label="이름이나 번호로 찾기"><select id="area" aria-label="분야"><option value="">모든 분야</option></select><select id="order" aria-label="차례"><option value="no">번호 차례</option><option value="easy">쉬운 것부터</option><option value="hard">어려운 것부터</option></select></div>
+<div class="row" id="picks"></div></header>
+<main><p class="cnt" id="n" aria-live="polite">목록을 불러오는 중입니다.</p><div id="list"></div></main>
+</section>
+<section id="proof" hidden></section>
+<script>
+{
+const $=i=>document.getElementById(i),cache={}
+let L=[],tab='human',back=0
+try{tab=localStorage.getItem('tab')==='vec'?'vec':'human'}catch{}
+// text -> safe HTML; ^{..} and _{..} become raised and lowered text
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`)
+const m=s=>{s=esc(s);for(let p;p!==s;){p=s;s=s.replace(/\^\{([^{}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^{}]*)\}/g,'<sub>$1</sub>')}return s}
+const get=f=>cache[f]??=fetch(`data/${f}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{delete cache[f];throw e})
+
+function list(){
+  const q=$('q').value.trim().toLowerCase().replace(/\s/g,''),a=$('area').value,o=$('order').value
+  let R=L.filter(r=>(!a||r[2]===a)&&(!q||String(r[0])===q||r[1].toLowerCase().replace(/\s/g,'').includes(q)))
+  if(o!=='no')R=[...R].sort((x,y)=>(x[4]-y[4])*(o==='easy'?1:-1)||x[0]-y[0])
+  $('n').textContent=R.length?`${R.length}개. 오른쪽 숫자는 증명에 공식을 쓴 횟수입니다.`:'찾는 정리가 없습니다. 다른 낱말로 찾아 보세요.'
+  let h='',area=null
+  for(const r of R){
+    if(o==='no'&&r[2]!==area){h+=(area===null?'':'</ol>')+`<h2>${esc(area=r[2])}</h2><ol>`}else if(area===null){area='';h+='<ol>'}
+    h+=`<li><a href="#t${+r[0]}"><span class="no">${+r[0]}</span><b>${esc(r[1])}</b><span class="cnt">${+r[4]}번</span><span class="f">${m(r[3])}</span></a></li>`
+  }
+  $('list').innerHTML=h+(h?'</ol>':'')
+}
+
+const eqn=l=>`${m(l.e)}${l.q?`<span class="sm">곱하는 값: <i>${m(l.q)}</i></span>`:''}${l.w?`<span class="sm">(조건 ${m(l.w)} 을 정리한 것)</span>`:''}${l.now?`<span class="sm">바꾸면: <i>${m(l.now)}</i></span>`:''}`
+const sub=l=>l.sub?`<details><summary>왜 그런가 (${l.sub.length}걸음)</summary>${steps(l.sub)}</details>`:''
+const steps=S=>`<ol class="steps">${S.map(l=>l.many
+  ?`<li><details${l.many.length<5?' open':''}><summary><span class="nm">${esc(l.n)}</span> ${l.many.length}번</summary><ul>${l.many.map(x=>`<li>${eqn(x)}${sub(x)}</li>`).join('')}</ul></details></li>`
+  :`<li><span class="nm">${esc(l.n)}</span><br>${eqn(l)}${sub(l)}</li>`).join('')}</ol>`
+const human=g=>g.human.map(([k,v])=>k==='h'?`<h3>${esc(v)}</h3>`:k==='p'?`<p>${m(v)}</p>`:k==='f'?`<div class="eq">${m(v)}</div>`:steps(v)).join('')
+
+const show=v=>`<code>{${v.map(([a,c])=>`${a}: ${esc(c)}`).join(', ')}}</code>`
+function vec(v){
+  const cols=v.left?[['왼쪽',v.left],['오른쪽',v.right]]:v.rows.map((r,i)=>[`${i+1}번`,r.v]),small=v.axes.length<=16&&cols.length<=6
+  let h=v.times?`<p>목표에 미리 곱한 분모: ${v.times.map(([d,k])=>m(d)+(k>1?` (${+k}번)`:'')).join(', ')}</p>`:''
+  if(small){
+    const last=v.left?'뺀 것':'모두 더한 것 = 목표',at=(x,i)=>(x.find(([a])=>a===i)||[0,'0'])[1],cell=(c,g)=>`<td class="${g?'g':c==='0'?'z':''}">${esc(c.replace('-','−'))}</td>`
+    h+=`<div class="scroll"><table><thead><tr><th>칸</th>${cols.map(c=>`<th>${c[0]}</th>`).join('')}<th class="g">${last}</th></tr></thead><tbody>${v.axes.map(([i,a])=>`<tr><th><u>${+i}</u>${m(a)}</th>${cols.map(c=>cell(at(c[1],i))).join('')}${cell(at(v.goal,i),1)}</tr>`).join('')}</tbody></table></div>`
+  }else{
+    const ax=`<div class="ax">${v.axes.map(([i,a])=>`<span><u>${+i}</u>${m(a)}</span>`).join('')}</div>`
+    h+=v.axes.length>30?`<details><summary>칸 ${v.axes.length}개가 각각 무엇의 개수인지 보기</summary>${ax}</details>`:`<p>칸 번호가 뜻하는 것</p>${ax}`
+    h+=`<p><b>목표 벡터</b><br>${show(v.goal)}</p>`
+    if(v.left)h+=`<p><b>왼쪽 벡터</b><br>${show(v.left)}</p><p><b>오른쪽 벡터</b><br>${show(v.right)}</p>`
+  }
+  if(!v.left)h+=`<ol class="steps">${v.rows.map(r=>`<li><span class="nm">${esc(r.n)}</span>${small?'':'<br>'+show(r.v)}<br>${m(r.e)}<span class="sm">곱하는 값: <i>${m(r.q)}</i>${r.by?`, 이 등식의 증명은 보조 계산 ${+r.by}`:''}</span></li>`).join('')}</ol><p>위 ${v.rows.length}개 벡터를 더하면 목표 벡터와 모든 칸이 같습니다.</p>`
+  else h+='<p>두 벡터가 모든 칸에서 같습니다. 그래서 빼면 모두 0입니다.</p>'
+  return h+(v.extra||[]).map(e=>`<details><summary>보조 계산 ${+e.k}: ${m(e.e)}</summary>${vec(e)}</details>`).join('')
+}
+
+function body(d){
+  const many=d.goals.length>1
+  const formulas=`<h2>출발한 공식</h2>${d.formulas.length?`<p>아래 공식은 이 증명 안에서 새로 증명하지 않고 가져다 썼습니다. ‘유도’는 출발 공식에서 바로 나오는 것입니다.</p><ul class="fm">${d.formulas.map(f=>`<li><span class="nm">${esc(f[0])}</span> <span class="cnt">${f[2]?'유도':'출발 공식'}, ${+f[3]}번</span><br>${m(f[1])}</li>`).join('')}</ul>`:`<p>더하기와 곱하기의 기본 성질${d.uses?', 그리고 위에 적은 조건만':'만'} 썼습니다.</p>`}${d.side?`<p>함께 쓰는 전제: ${d.side.map(m).join(', ')}</p>`:''}<p class="cnt">AI 에이전트가 증명 프로그램의 출력으로 만든 글입니다. 같은 증명을 검사 프로그램 Lean 4도 통과시켰습니다.</p>`
+  const head=g=>g.t?`<h2>${esc(g.t)}</h2>`:''
+  if(tab==='vec')return `<p>식 하나를 숫자 목록(벡터)으로 적습니다. 칸 하나는 ab나 x² 같은 것 하나이고, 칸의 숫자는 그것이 몇 개인지입니다. 공식은 (왼쪽 − 오른쪽)을 적고 ‘곱하는 값’을 곱한 벡터입니다. 이 벡터들을 더해 목표 벡터가 나오면 증명이 끝납니다.</p><p>칸 번호표는 1000개 증명이 하나를 함께 씁니다. 같은 번호는 어느 증명에서나 같은 뜻이고, 여기 안 보이는 칸은 모두 0입니다. 그래서 다른 증명의 벡터와 바로 더하거나 비교할 수 있습니다.</p>${d.goals.some(g=>g.vec.axes.length>16||g.vec.rows.length>6||g.vec.extra)?'<p class="cnt"><code>{1: 2, 3: -1}</code>은 1번 칸이 2, 3번 칸이 −1, 나머지 칸은 0이라는 뜻입니다.</p>':''}${d.goals.map(g=>head(g)+vec(g.vec)).join('')}${formulas}`
+  return `${d.note?`<div class="key"><p><b>큰 줄기</b></p>${d.note.map(s=>`<p>${m(s)}</p>`).join('')}</div>`:''}${d.seq?'<p>처음에 맞다는 것과, 한 번 맞으면 그다음에도 맞다는 것을 보이면 끝없이 이어서 모두 맞습니다(귀납법).</p>':''}${d.goals.map(g=>head(g)+(g.goal&&(many||g.t)?`<p>보일 것</p><div class="eq">${m(g.goal)}</div>`:'')+human(g)).join('')}${formulas}`
+}
+
+async function open(n){
+  const P=$('proof')
+  if(!P.hidden||!$('home').hidden)back=$('home').hidden?back:scrollY
+  $('home').hidden=true;P.hidden=false
+  P.innerHTML='<main><p>증명을 불러오는 중입니다.</p></main>'
+  let d
+  try{d=(await get(String(Math.floor((n-1)/50)).padStart(2,'0')))[(n-1)%50]}catch{P.innerHTML='<main><p>증명을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 눌러 주세요.</p><a class="btn" href="#list">목록으로</a></main>';return}
+  if(location.hash!=='#t'+n)return
+  const seq=d.seq?`<p>수의 규칙: ${d.seq.map(([a,b,c])=>`${m(a)}의 첫 값은 ${m(b)}, 다음 값은 ${m(c)}`).join(' / ')}${d.seqclaim?`. 그러면 ${m(d.seqclaim)}`:''}</p>`:''
+  P.innerHTML=`<header><nav><a class="btn" href="#list">목록</a><span class="row">${n>1?`<a class="btn" href="#t${n-1}" aria-label="앞 정리">${n-1}번</a>`:''}${n<1000?`<a class="btn" href="#t${n+1}" aria-label="다음 정리">${n+1}번</a>`:''}</span></nav>
+<h1>${n}. ${esc(d.name)}</h1><p class="claim">${m(d.claim)}</p>${d.conds?`<p>조건: ${d.conds.map(m).join(', ')}</p>`:''}${seq}<p>공식을 ${+d.uses}번 썼습니다.</p></header>
+<main><details class="leg"><summary>기호 읽는 법</summary><ul><li>|AB|²: 점 A와 B 사이 거리의 제곱. |U|²: 화살표 U의 길이의 제곱</li><li>A • B: 내적(0이면 두 화살표가 직각). A × B: 외적</li><li>f′: f를 x로 미분한 것. ∂<sub>x</sub>f: x 방향으로만 미분한 것</li><li>∫<sub>x</sub> f: x 방향으로 적분한 것. ∬, ∭: 직사각형, 상자 전체에서 적분한 것</li><li>f|<sub>x=a</sub>: x가 a인 곳(왼쪽 끝)에서 f의 값</li><li>∇f: x, y, z 방향 미분을 모은 것. ∇²f: 방향마다 두 번 미분해 더한 것</li><li>√, e, log, sin, cos: 제곱근, 지수, 로그, 사인, 코사인</li></ul></details><div class="tabs" role="tablist"><button role="tab" id="tab-human">사람이 읽는 글</button><button role="tab" id="tab-vec">컴퓨터가 읽는 벡터</button></div><div id="body" role="tabpanel"></div></main>`
+  const draw=()=>{for(const t of['human','vec'])$('tab-'+t).setAttribute('aria-selected',t===tab);$('body').innerHTML=body(d)}
+  for(const t of['human','vec'])$('tab-'+t).onclick=()=>{tab=t;try{localStorage.setItem('tab',t)}catch{};draw()}
+  draw();scrollTo(0,0)
+}
+function route(){
+  const n=+(/^#t(\d+)$/.exec(location.hash)||[])[1]
+  if(n>=1&&n<=1000)open(n)
+  else{$('proof').hidden=true;$('home').hidden=false;scrollTo(0,back)}
+}
+const picks=['피타고라스 정리','탈레스 정리(반원 위의 원주각은 직각)','자연수의 합','그린 정리','3차원 나비에–스토크스 방정식의 에너지 등식']
+get('list').then(R=>{
+  L=R
+  $('area').insertAdjacentHTML('beforeend',[...new Set(L.map(r=>r[2]))].map(a=>`<option>${esc(a)}</option>`).join(''))
+  $('picks').innerHTML=picks.map(p=>L.find(r=>r[1]===p)).filter(Boolean).map(r=>`<a class="btn" href="#t${+r[0]}">${esc(r[1].replace(/\(.*/,'').replace(' 방정식의',''))}</a>`).join('')
+  list();route()
+}).catch(()=>{$('n').textContent='목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 새로 고쳐 주세요.'})
+for(const i of['q','area','order'])$(i).addEventListener('input',list)
+addEventListener('hashchange',route)
+}
+</script></body></html>
