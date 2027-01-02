@@ -1,0 +1,695 @@
+[
+ {
+  "name": "NEG_ZERO",
+  "hint": [],
+  "lhs": "neg(0)",
+  "rhs": "0",
+  "steps": [
+   {
+    "use": "S3",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "x": "neg(0)"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "y": "neg(0)",
+     "x": "0"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "x": "0"
+    }
+   }
+  ]
+ },
+ {
+  "name": "CANCEL",
+  "hint": [],
+  "lhs": "(x + (y + neg(x)))",
+  "rhs": "y",
+  "steps": [
+   {
+    "use": "S2",
+    "direction": "->",
+    "path": [
+     2
+    ],
+    "with": {
+     "y": "neg(x)",
+     "x": "y"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "z": "y",
+     "y": "neg(x)",
+     "x": "x"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "x": "x"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "y": "0",
+     "x": "y"
+    }
+   },
+   {
+    "use": "S3",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "x": "y"
+    }
+   }
+  ]
+ },
+ {
+  "name": "NEG_NEG",
+  "hint": [],
+  "lhs": "neg(neg(x))",
+  "rhs": "x",
+  "steps": [
+   {
+    "use": "CANCEL",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "y": "neg(neg(x))",
+     "x": "x"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "->",
+    "path": [
+     2
+    ],
+    "with": {
+     "y": "neg(x)",
+     "x": "neg(neg(x))"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [
+     2
+    ],
+    "with": {
+     "x": "neg(x)"
+    }
+   },
+   {
+    "use": "S3",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "x": "x"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SUM_NEG",
+  "hint": [],
+  "lhs": "((x + y) + (neg(x) + neg(y)))",
+  "rhs": "0",
+  "steps": [
+   {
+    "use": "S1",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "z": "(neg(x) + neg(y))",
+     "y": "y",
+     "x": "x"
+    }
+   },
+   {
+    "use": "CANCEL",
+    "direction": "->",
+    "path": [
+     2
+    ],
+    "with": {
+     "x": "y",
+     "y": "neg(x)"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "x": "x"
+    }
+   }
+  ]
+ },
+ {
+  "name": "NEG_ADD",
+  "hint": [
+   "(neg((x + y)) + ((x + y) + (neg(x) + neg(y))))"
+  ],
+  "lhs": "neg((x + y))",
+  "rhs": "(neg(x) + neg(y))",
+  "steps": [
+   {
+    "use": "S3",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "x": "neg((x + y))"
+    }
+   },
+   {
+    "use": "SUM_NEG",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "y": "y",
+     "x": "x"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "z": "(neg(x) + neg(y))",
+     "y": "(x + y)",
+     "x": "neg((x + y))"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "y": "(x + y)",
+     "x": "neg((x + y))"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "x": "(x + y)"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "y": "0",
+     "x": "(neg(x) + neg(y))"
+    }
+   },
+   {
+    "use": "S3",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "x": "(neg(x) + neg(y))"
+    }
+   }
+  ]
+ },
+ {
+  "name": "RIGHT_ADD",
+  "hint": [],
+  "lhs": "dot(u, vadd(v, w))",
+  "rhs": "(dot(u, v) + dot(u, w))",
+  "steps": [
+   {
+    "use": "D2",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "v": "vadd(v, w)",
+     "u": "u"
+    }
+   },
+   {
+    "use": "D1",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "w": "u",
+     "v": "w",
+     "u": "v"
+    }
+   },
+   {
+    "use": "D2",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "v": "w",
+     "u": "u"
+    }
+   },
+   {
+    "use": "D2",
+    "direction": "<-",
+    "path": [
+     1
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   }
+  ]
+ },
+ {
+  "name": "RIGHT_NEG",
+  "hint": [],
+  "lhs": "dot(u, vneg(v))",
+  "rhs": "neg(dot(u, v))",
+  "steps": [
+   {
+    "use": "D2",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "v": "vneg(v)",
+     "u": "u"
+    }
+   },
+   {
+    "use": "D3",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "v": "u",
+     "u": "v"
+    }
+   },
+   {
+    "use": "D2",
+    "direction": "<-",
+    "path": [
+     1
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SQ_ADD",
+  "hint": [],
+  "lhs": "dot(vadd(u, v), vadd(u, v))",
+  "rhs": "((dot(u, u) + dot(v, v)) + (dot(u, v) + dot(u, v)))",
+  "steps": [
+   {
+    "use": "D1",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "w": "vadd(u, v)",
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "RIGHT_ADD",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "w": "v",
+     "v": "u",
+     "u": "u"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "z": "dot(v, vadd(u, v))",
+     "y": "dot(u, v)",
+     "x": "dot(u, u)"
+    }
+   },
+   {
+    "use": "RIGHT_ADD",
+    "direction": "->",
+    "path": [
+     2,
+     2
+    ],
+    "with": {
+     "w": "v",
+     "v": "u",
+     "u": "v"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "z": "dot(v, v)",
+     "y": "dot(v, u)",
+     "x": "dot(u, v)"
+    }
+   },
+   {
+    "use": "D2",
+    "direction": "<-",
+    "path": [
+     2,
+     1,
+     2
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "S2",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "y": "(dot(u, v) + dot(u, v))",
+     "x": "dot(v, v)"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "z": "(dot(u, v) + dot(u, v))",
+     "y": "dot(v, v)",
+     "x": "dot(u, u)"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SQ_SUB",
+  "hint": [],
+  "lhs": "dot(vadd(u, vneg(v)), vadd(u, vneg(v)))",
+  "rhs": "((dot(u, u) + dot(v, v)) + neg((dot(u, v) + dot(u, v))))",
+  "steps": [
+   {
+    "use": "SQ_ADD",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "v": "vneg(v)",
+     "u": "u"
+    }
+   },
+   {
+    "use": "D3",
+    "direction": "->",
+    "path": [
+     1,
+     2
+    ],
+    "with": {
+     "v": "vneg(v)",
+     "u": "v"
+    }
+   },
+   {
+    "use": "RIGHT_NEG",
+    "direction": "->",
+    "path": [
+     1,
+     2,
+     1
+    ],
+    "with": {
+     "v": "v",
+     "u": "v"
+    }
+   },
+   {
+    "use": "NEG_NEG",
+    "direction": "->",
+    "path": [
+     1,
+     2
+    ],
+    "with": {
+     "x": "dot(v, v)"
+    }
+   },
+   {
+    "use": "RIGHT_NEG",
+    "direction": "->",
+    "path": [
+     2,
+     2
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "RIGHT_NEG",
+    "direction": "->",
+    "path": [
+     2,
+     1
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "NEG_ADD",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "y": "dot(u, v)",
+     "x": "dot(u, v)"
+    }
+   }
+  ]
+ },
+ {
+  "name": "SUM_DIFF",
+  "hint": [],
+  "lhs": "dot(vadd(u, v), vadd(u, vneg(v)))",
+  "rhs": "(dot(u, u) + neg(dot(v, v)))",
+  "steps": [
+   {
+    "use": "RIGHT_ADD",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "w": "vneg(v)",
+     "v": "u",
+     "u": "vadd(u, v)"
+    }
+   },
+   {
+    "use": "D1",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "w": "u",
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "->",
+    "path": [],
+    "with": {
+     "z": "dot(vadd(u, v), vneg(v))",
+     "y": "dot(v, u)",
+     "x": "dot(u, u)"
+    }
+   },
+   {
+    "use": "D1",
+    "direction": "->",
+    "path": [
+     2,
+     2
+    ],
+    "with": {
+     "w": "vneg(v)",
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [
+     2
+    ],
+    "with": {
+     "z": "dot(v, vneg(v))",
+     "y": "dot(u, vneg(v))",
+     "x": "dot(v, u)"
+    }
+   },
+   {
+    "use": "RIGHT_NEG",
+    "direction": "->",
+    "path": [
+     2,
+     1,
+     2
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   },
+   {
+    "use": "D2",
+    "direction": "->",
+    "path": [
+     2,
+     1,
+     1
+    ],
+    "with": {
+     "v": "u",
+     "u": "v"
+    }
+   },
+   {
+    "use": "S4",
+    "direction": "->",
+    "path": [
+     2,
+     1
+    ],
+    "with": {
+     "x": "dot(u, v)"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "z": "dot(v, vneg(v))",
+     "y": "0",
+     "x": "dot(u, u)"
+    }
+   },
+   {
+    "use": "S3",
+    "direction": "->",
+    "path": [
+     1
+    ],
+    "with": {
+     "x": "dot(u, u)"
+    }
+   },
+   {
+    "use": "RIGHT_NEG",
+    "direction": "->",
+    "path": [
+     2
+    ],
+    "with": {
+     "v": "v",
+     "u": "v"
+    }
+   }
+  ]
+ },
+ {
+  "name": "TWICE_DOT",
+  "hint": [],
+  "lhs": "(dot(u, v) + dot(u, v))",
+  "rhs": "(dot(vadd(u, v), vadd(u, v)) + neg((dot(u, u) + dot(v, v))))",
+  "steps": [
+   {
+    "use": "CANCEL",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "x": "(dot(u, u) + dot(v, v))",
+     "y": "(dot(u, v) + dot(u, v))"
+    }
+   },
+   {
+    "use": "S1",
+    "direction": "<-",
+    "path": [],
+    "with": {
+     "z": "neg((dot(u, u) + dot(v, v)))",
+     "y": "(dot(u, v) + dot(u, v))",
+     "x": "(dot(u, u) + dot(v, v))"
+    }
+   },
+   {
+    "use": "SQ_ADD",
+    "direction": "<-",
+    "path": [
+     1
+    ],
+    "with": {
+     "v": "v",
+     "u": "u"
+    }
+   }
+  ]
+ }
+]

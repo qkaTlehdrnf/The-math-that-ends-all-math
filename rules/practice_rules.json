@@ -1,0 +1,151 @@
+{
+ "budget": 20000,
+ "runs": [
+  {
+   "config": "rules",
+   "slack": 16,
+   "method": "two-way",
+   "cases": {
+    "R1-P01": {
+     "steps": 7,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P02": {
+     "steps": 5,
+     "terms": 1804,
+     "rules": [
+      "SQ_ADD"
+     ]
+    },
+    "R1-P04": {
+     "steps": 4,
+     "terms": 16194,
+     "rules": [
+      "SUM_DIFF"
+     ]
+    },
+    "R1-P05": {
+     "steps": 4,
+     "terms": 20000,
+     "rules": [
+      "CANCEL",
+      "SUM_DIFF"
+     ]
+    },
+    "R1-P06": {
+     "steps": 3,
+     "terms": 20000,
+     "rules": [
+      "CANCEL",
+      "SQ_SUB"
+     ]
+    },
+    "R1-P08": {
+     "steps": 3,
+     "terms": 7527,
+     "rules": [
+      "TWICE_DOT"
+     ]
+    },
+    "R1-P09": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P10": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P11": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P12": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    }
+   }
+  },
+  {
+   "config": "rules",
+   "slack": 16,
+   "method": "docking",
+   "cases": {
+    "R1-P01": {
+     "steps": 7,
+     "terms": 1310,
+     "rules": []
+    },
+    "R1-P02": {
+     "steps": 5,
+     "terms": 251,
+     "rules": [
+      "SQ_ADD"
+     ]
+    },
+    "R1-P04": {
+     "steps": 4,
+     "terms": 689,
+     "rules": [
+      "SUM_DIFF"
+     ]
+    },
+    "R1-P05": {
+     "steps": 4,
+     "terms": 3716,
+     "rules": [
+      "CANCEL",
+      "SUM_DIFF"
+     ]
+    },
+    "R1-P06": {
+     "steps": 3,
+     "terms": 3691,
+     "rules": [
+      "CANCEL",
+      "SQ_SUB"
+     ]
+    },
+    "R1-P08": {
+     "steps": 3,
+     "terms": 154,
+     "rules": [
+      "TWICE_DOT"
+     ]
+    },
+    "R1-P09": {
+     "steps": 9,
+     "terms": 6212,
+     "rules": [
+      "NEG_ZERO",
+      "SQ_ADD",
+      "SQ_SUB"
+     ]
+    },
+    "R1-P10": {
+     "steps": 8,
+     "terms": 15040,
+     "rules": [
+      "CANCEL",
+      "SQ_ADD",
+      "SQ_SUB"
+     ]
+    },
+    "R1-P11": {
+     "steps": null,
+     "terms": 20077,
+     "rules": []
+    },
+    "R1-P12": {
+     "steps": null,
+     "terms": 20025,
+     "rules": []
+    }
+   }
+  }
+ ]
+}

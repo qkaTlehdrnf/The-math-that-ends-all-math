@@ -1,0 +1,119 @@
+{
+ "budget": 20000,
+ "runs": [
+  {
+   "config": "axioms",
+   "slack": 6,
+   "method": "two-way",
+   "cases": {
+    "R1-P01": {
+     "steps": 7,
+     "terms": 350,
+     "rules": []
+    },
+    "R1-P02": {
+     "steps": 11,
+     "terms": 855,
+     "rules": []
+    },
+    "R1-P04": {
+     "steps": 10,
+     "terms": 2881,
+     "rules": []
+    },
+    "R1-P05": {
+     "steps": null,
+     "terms": 128,
+     "rules": []
+    },
+    "R1-P06": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P08": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P09": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P10": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P11": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P12": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    }
+   }
+  },
+  {
+   "config": "axioms",
+   "slack": 6,
+   "method": "docking",
+   "cases": {
+    "R1-P01": {
+     "steps": 7,
+     "terms": 165,
+     "rules": []
+    },
+    "R1-P02": {
+     "steps": 11,
+     "terms": 531,
+     "rules": []
+    },
+    "R1-P04": {
+     "steps": 10,
+     "terms": 1771,
+     "rules": []
+    },
+    "R1-P05": {
+     "steps": null,
+     "terms": 128,
+     "rules": []
+    },
+    "R1-P06": {
+     "steps": null,
+     "terms": 20006,
+     "rules": []
+    },
+    "R1-P08": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P09": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P10": {
+     "steps": null,
+     "terms": 20000,
+     "rules": []
+    },
+    "R1-P11": {
+     "steps": null,
+     "terms": 20010,
+     "rules": []
+    },
+    "R1-P12": {
+     "steps": null,
+     "terms": 20002,
+     "rules": []
+    }
+   }
+  }
+ ]
+}
